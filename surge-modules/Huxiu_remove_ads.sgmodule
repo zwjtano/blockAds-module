@@ -1,30 +1,36 @@
 #!name=虎嗅去广告 - Surge
 #!desc=移除广告配置、信息流直播预约横幅、相关文章推荐、48小时热文推荐，精简搜索页面。；由 Loon 插件自动转换为 Surge 模块，建议导入前抽查。
-#!homepage=https://kelee.one/Tool/Loon/Lpx/Huxiu_remove_ads.lpx
+#!homepage=https://hub.kelee.one/plugins/Huxiu_remove_ads.lpx
 #!system=ios
 #!openUrl=https://apps.apple.com/app/id557509598
-#!author=可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md]
+#!author=可莉🅥[http://10.0.0.5:3100/isous/ProxyResource/src/branch/main/README.md]
 #!tag=去广告
 #!system=
 #!system_version=
 #!homepage=https://hub.kelee.one
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Huxiu.png
+#!icon=https://hub.kelee.one/icons/app/Huxiu.png
 #!date=2026-10-02 13:57:49
 
 [Rule]
 DOMAIN, api-ad-product.huxiu.com, REJECT
 
 [URL Rewrite]
+# 广告配置
 request if ${url} ~= /^https:\/\/api-ms-config\.huxiu\.com\/v1\/adConfig$/i then reject_dict(200)
 
+# 咨询 - 推荐 - 直播预约
 request if ${url} ~= /^https:\/\/api-web-feed\.huxiu\.com\/v1\/index\/recommendContentsNew$/i then reject_dict(200)
 
+# 视频 - 平台精选 - 直播预约
 response if ${url} ~= /^https:\/\/api-ms-feed\.huxiu\.com\/v1\/media\/recommend$/i then response.json.delete("data.live")
 
+# 热搜
 request if ${url} ~= /^https:\/\/api-search\.huxiu\.com\/api\/searchIndex$/i then reject_dict(200)
 
+# 文末 - 相关文章推荐
 request if ${url} ~= /^https:\/\/api-article\.huxiu\.com\/v2\/article\/getTextArticleRelated$/i then reject_dict(200)
 
+# 文末 - 48小时热文
 request if ${url} ~= /^https:\/\/api-web-moment\.huxiu\.com\/v3\/moment\/getDetailRecdArticle$/i then reject_dict(200)
 
 [MITM]

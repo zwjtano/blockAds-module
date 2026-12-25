@@ -1,14 +1,14 @@
 #!name=Follow每日签到 - Surge
 #!desc=Follow每日签到，需要进入此插件的主页链接，阅读使用说明操作。；由 Loon 插件自动转换为 Surge 模块，建议导入前抽查。
-#!homepage=https://kelee.one/Tool/Loon/Lpx/FollowRSS_checkin.lpx
+#!homepage=https://hub.kelee.one/plugins/FollowRSS_checkin.lpx
 #!system=ios
 #!openUrl=https://follow.is
-#!author=gideonsenku[https://github.com/gideonsenku], 可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md]
+#!author=gideonsenku[https://github.com/gideonsenku], 可莉🅥[http://10.0.0.5:3100/isous/ProxyResource/src/branch/main/README.md]
 #!tag=签到
 #!system=
 #!system_version=
-#!homepage=https://github.com/luestr/ProxyResource/blob/main/Resource/Markdown/FollowRSS/README.md
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/FollowRSS.png
+#!homepage=http://10.0.0.5:3100/isous/ProxyResource/src/branch/main/Resource/Markdown/FollowRSS/README.md
+#!icon=https://hub.kelee.one/icons/app/FollowRSS.png
 #!date=2026-10-02 13:57:49
 
 [Argument]
@@ -17,7 +17,8 @@ cookie=input, "", tag=Cookie, desc=这里需要输入Cookie的值
 cron=input, "0 1 * * *", tag=定时参数, desc=这里需要输入符合CRON表达式的参数
 
 [Script]
-cron ${cron} then script("https://kelee.one/Resource/JavaScript/FollowRSS/FollowRSS_checkin.js", {${token}, ${cookie}}) with tag="Follow每日签到", timeout=120
+# 定时签到
+cron ${cron} then script("https://hub.kelee.one/js/FollowRSS/FollowRSS_checkin.js", {${token}, ${cookie}}) with tag="Follow每日签到", timeout=120
 
 [MITM]
 hostname = %APPEND% api.follow.is

@@ -1,6 +1,6 @@
 #!name=Script-Hub - Surge
 #!desc=将其他工具的Rewrite、Rule和JavaScript资源转换为Loon能识别的格式，使用前请在本插件的详情页面为[PROXY]项分配代理策略。在插件列表中点击此插件上的链接查看使用方法。；由 Loon 插件自动转换为 Surge 模块，建议导入前抽查。
-#!homepage=https://kelee.one/Tool/Loon/Lpx/Script-Hub.lpx
+#!homepage=https://hub.kelee.one/plugins/Script-Hub.lpx
 #!system=ios
 #!openUrl=https://script.hub/
 #!author=xream[https://github.com/xream], Keywos[https://github.com/Keywos], CKYB[https://github.com/CKYB], 小白脸
@@ -8,7 +8,7 @@
 #!system=
 #!system_version=
 #!homepage=https://hub.kelee.one
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/Other_icon/120px/Script-Hub.png
+#!icon=https://hub.kelee.one/icons/other/Script-Hub.png
 #!date=2026-10-02 13:57:49
 #!select=ScriptHub通知,开启通知,关闭通知,跟随链接
 #!input=Parser_body_max

@@ -1,6 +1,6 @@
 #!name=WARP节点查询 - Surge
 #!desc=显示WARP节点的详细信息，请在所有节点页面选择一个节点长按，出现菜单后进行测试。；由 Loon 插件自动转换为 Surge 模块，建议导入前抽查。
-#!homepage=https://kelee.one/Tool/Loon/Lpx/WARP_Node_Query.lpx
+#!homepage=https://hub.kelee.one/plugins/WARP_Node_Query.lpx
 #!system=ios
 #!openUrl=https://itunes.apple.com/app/id1423538627
 #!author=VirgilClyne[https://github.com/VirgilClyne], I-am-R-E[https://github.com/I-am-R-E]
@@ -8,10 +8,11 @@
 #!system=
 #!system_version=
 #!homepage=https://hub.kelee.one
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/1.1.1.1.png
+#!icon=https://hub.kelee.one/icons/app/1.1.1.1.png
 #!date=2026-10-02 13:57:49
 
 [Script]
+# WARP节点查询
 generic then script("https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/js/1.1.1.1.panel.js") with tag="WARP · INFO", img_url="icloud.circle.system", timeout=10
 
 [MITM]

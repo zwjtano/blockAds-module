@@ -1,23 +1,27 @@
 #!name=Roborock去广告 - Surge
 #!desc=移除横幅、活动推广、机器人图标，精简服务中心。；由 Loon 插件自动转换为 Surge 模块，建议导入前抽查。
-#!homepage=https://kelee.one/Tool/Loon/Lpx/Roborock_remove_ads.lpx
+#!homepage=https://hub.kelee.one/plugins/Roborock_remove_ads.lpx
 #!system=ios
 #!openUrl=https://apps.apple.com/app/id1462875428
-#!author=可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md]
+#!author=可莉🅥[http://10.0.0.5:3100/isous/ProxyResource/src/branch/main/README.md]
 #!tag=去广告
 #!system=
 #!system_version=
 #!homepage=https://hub.kelee.one
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Roborock.png
+#!icon=https://hub.kelee.one/icons/app/Roborock.png
 #!date=2026-10-02 13:57:49
 
 [URL Rewrite]
+# 活动横幅
 request if ${url} ~= /^https:\/\/cniot\.roborock\.com\/api\/v1\/activity\/banner\/list$/i then reject_dict(200)
 
+# 最新活动
 request if ${url} ~= /^https:\/\/cniot\.roborock\.com\/api\/v1\/activity\/latest$/i then reject_dict(200)
 
+# 机器人图标主题
 request if ${url} ~= /^https:\/\/cniot\.roborock\.com\/api\/v1\/app\/theme\/device\/icon\?/i then reject(404)
 
+# 我的 - 服务中心
 response if ${url} ~= /^https:\/\/api\.roborock\.com\/v2\/h5\.page\.item\.info\?id=4115$/i then response.json.jq(".data |= map(select(.title == \"常用功能\"))")
 
 [MITM]

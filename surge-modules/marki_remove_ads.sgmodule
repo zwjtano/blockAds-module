@@ -1,19 +1,21 @@
 #!name=马克水印相机去广告 - Surge
 #!desc=移除开屏广告，拍摄首页悬浮挂件，侧边栏横幅广告。；由 Loon 插件自动转换为 Surge 模块，建议导入前抽查。
-#!homepage=https://kelee.one/Tool/Loon/Lpx/marki_remove_ads.lpx
+#!homepage=https://hub.kelee.one/plugins/marki_remove_ads.lpx
 #!system=ios
 #!openUrl=https://apps.apple.com/app/id1518226677
-#!author=可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md]
+#!author=可莉🅥[http://10.0.0.5:3100/isous/ProxyResource/src/branch/main/README.md]
 #!tag=去广告
 #!system=
 #!system_version=
 #!homepage=https://hub.kelee.one
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/marki.png
+#!icon=https://hub.kelee.one/icons/app/marki.png
 #!date=2026-10-02 13:57:49
 
 [URL Rewrite]
+# 悬浮挂件
 request if ${url} ~= /^https:\/\/marki\.markiapp\.com\/mkg\/MomStats\/getFlowWindowList$/i then reject_dict(200)
 
+# 广告下发
 request if ${url} ~= /^https?:\/\/marki\.markiapp\.com\/mkg\/Advertising\//i then reject_dict(200)
 request if ${url} ~= /^https:\/\/marki\.markiapp\.com\/mkg\/MomStats\/getIntegralAdv$/i then reject_dict(200)
 request if ${url} ~= /^https:\/\/market-callback\.markiapp\.com\/adcenter\//i then reject_dict(200)

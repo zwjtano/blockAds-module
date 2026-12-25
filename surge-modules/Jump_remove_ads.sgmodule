@@ -1,6 +1,6 @@
 #!name=Jump去广告 - Surge
 #!desc=移除Jump开屏广告；由 Loon 插件自动转换为 Surge 模块，建议导入前抽查。
-#!homepage=https://kelee.one/Tool/Loon/Lpx/Jump_remove_ads.lpx
+#!homepage=https://hub.kelee.one/plugins/Jump_remove_ads.lpx
 #!system=ios
 #!openUrl=https://apps.apple.com/app/id1529434108
 #!author=MoonYuki[https://github.com/MoonYuki]
@@ -8,10 +8,11 @@
 #!system=
 #!system_version=
 #!homepage=https://hub.kelee.one
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Jump.png
+#!icon=https://hub.kelee.one/icons/app/Jump.png
 #!date=2026-10-02 13:57:49
 
 [Rule]
+# 开屏广告
 DOMAIN, zlsdk.1rtb.net, REJECT
 DOMAIN, jp.ad.gameley.com, REJECT
 DOMAIN, toblog.ctobsnssdk.com, REJECT
@@ -21,6 +22,7 @@ DOMAIN, qh-material.taobao.com, REJECT
 DOMAIN-SUFFIX, admobile.top, REJECT
 
 [URL Rewrite]
+# 开屏广告
 response if ${url} ~= /^https:?\/\/switch.jumpvg.com\/jump\/getlaunchad\/v2$/i then response.json.jq("del(.data.adList)|.data.launchAd.showType=0")
 response if ${url} ~= /^https:?\/\/switch.jumpvg.com\/jump\/recommend\/ad_conf$/i then response.json.jq(".data=[]")
 

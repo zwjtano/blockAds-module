@@ -1,6 +1,6 @@
 #!name=Apple天气增强 - Surge
 #!desc=解锁Apple天气的全部功能、替换空气质量数据源、添加下一小时降水数据、添加天气数据。；由 Loon 插件自动转换为 Surge 模块，建议导入前抽查。
-#!homepage=https://kelee.one/Tool/Loon/Lpx/AppleWeatherEnhancer.lpx
+#!homepage=https://hub.kelee.one/plugins/AppleWeatherEnhancer.lpx
 #!system=ios
 #!openUrl=https://itunes.apple.com/app/id1069513131
 #!author=VirgilClyne[https://github.com/VirgilClyne], WordlessEcho[https://github.com/WordlessEcho], 001[https://github.com/001ProMax]
@@ -8,7 +8,7 @@
 #!system=iOS, iPadOS, macOS, watchOS
 #!system_version=18
 #!homepage=https://hub.kelee.one
-#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/AppleWeather.png
+#!icon=https://hub.kelee.one/icons/app/AppleWeather.png
 #!date=2026-10-02 13:57:49
 
 [Argument]

@@ -1,84 +1,84 @@
 [
   {
     "name": "HTTPDNS拦截器",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx",
+    "source": "https://hub.kelee.one/plugins/Block_HTTPDNS.lpx",
     "output": "surge-modules/Block_HTTPDNS.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "广告平台拦截器",
-    "source": "https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx",
+    "source": "https://hub.kelee.one/plugins/BlockAdvertisers.lpx",
     "output": "surge-modules/BlockAdvertisers.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "1.1.1.1配置管理",
-    "source": "https://kelee.one/Tool/Loon/Lpx/1.1.1.1.lpx",
+    "source": "https://hub.kelee.one/plugins/1.1.1.1.lpx",
     "output": "surge-modules/1.1.1.1.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 14: Unconverted script line: request if ${url} ~= /^https?:\\/\\/(api|zero-trust-client)\\.cloudflareclient\\.com\\/(.*)\\/reg\\/[0-9a-f]{8}-[0-9a-f]{4}-[0-5][0-9a-f]{3}-[089ab][0-9a-f]{3}-[0-9a-f]{12}$/i then script(\"https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/js/1.1.1.1.request.js\") with tag=\"WARP Personal Request\", requires_body=true",
-      "line 15: Unconverted script line: response if ${url} ~= /^https?:\\/\\/(api|zero-trust-client)\\.cloudflareclient\\.com\\/(.*)\\/reg\\/[0-9a-f]{8}-[0-9a-f]{4}-[0-5][0-9a-f]{3}-[089ab][0-9a-f]{3}-[0-9a-f]{12}$/i then script(\"https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/js/1.1.1.1.response.js\") with tag=\"WARP Personal Response\", requires_body=true",
-      "line 16: Unconverted script line: request if ${url} ~= /^https?:\\/\\/(api|zero-trust-client)\\.cloudflareclient\\.com\\/(.*)\\/reg\\/t\\.[0-9a-f]{8}-[0-9a-f]{4}-[0-5][0-9a-f]{3}-[089ab][0-9a-f]{3}-[0-9a-f]{12}$/i then script(\"https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/js/1.1.1.1.request.js\") with tag=\"WARP Teams Request\", requires_body=true",
-      "line 17: Unconverted script line: response if ${url} ~= /^https?:\\/\\/(api|zero-trust-client)\\.cloudflareclient\\.com\\/(.*)\\/reg\\/t\\.[0-9a-f]{8}-[0-9a-f]{4}-[0-5][0-9a-f]{3}-[089ab][0-9a-f]{3}-[0-9a-f]{12}$/i then script(\"https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/js/1.1.1.1.response.js\") with tag=\"WARP Teams Response\", requires_body=true"
+      "line 15: Unconverted script line: request if ${url} ~= /^https?:\\/\\/(api|zero-trust-client)\\.cloudflareclient\\.com\\/(.*)\\/reg\\/[0-9a-f]{8}-[0-9a-f]{4}-[0-5][0-9a-f]{3}-[089ab][0-9a-f]{3}-[0-9a-f]{12}$/i then script(\"https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/js/1.1.1.1.request.js\") with tag=\"WARP Personal Request\", requires_body=true",
+      "line 16: Unconverted script line: response if ${url} ~= /^https?:\\/\\/(api|zero-trust-client)\\.cloudflareclient\\.com\\/(.*)\\/reg\\/[0-9a-f]{8}-[0-9a-f]{4}-[0-5][0-9a-f]{3}-[089ab][0-9a-f]{3}-[0-9a-f]{12}$/i then script(\"https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/js/1.1.1.1.response.js\") with tag=\"WARP Personal Response\", requires_body=true",
+      "line 18: Unconverted script line: request if ${url} ~= /^https?:\\/\\/(api|zero-trust-client)\\.cloudflareclient\\.com\\/(.*)\\/reg\\/t\\.[0-9a-f]{8}-[0-9a-f]{4}-[0-5][0-9a-f]{3}-[089ab][0-9a-f]{3}-[0-9a-f]{12}$/i then script(\"https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/js/1.1.1.1.request.js\") with tag=\"WARP Teams Request\", requires_body=true",
+      "line 19: Unconverted script line: response if ${url} ~= /^https?:\\/\\/(api|zero-trust-client)\\.cloudflareclient\\.com\\/(.*)\\/reg\\/t\\.[0-9a-f]{8}-[0-9a-f]{4}-[0-5][0-9a-f]{3}-[089ab][0-9a-f]{3}-[0-9a-f]{12}$/i then script(\"https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/js/1.1.1.1.response.js\") with tag=\"WARP Teams Response\", requires_body=true"
     ]
   },
   {
     "name": "5EPlay去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/5EPlay_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/5EPlay_remove_ads.lpx",
     "output": "surge-modules/5EPlay_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "36氪去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/36Kr_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/36Kr_remove_ads.lpx",
     "output": "surge-modules/36Kr_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "123云盘去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/123NetWorkDisk_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/123NetWorkDisk_remove_ads.lpx",
     "output": "surge-modules/123NetWorkDisk_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "360摄像机去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/360SmartCamera_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/360SmartCamera_remove_ads.lpx",
     "output": "surge-modules/360SmartCamera_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "360智慧生活去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/SafetyHome_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/SafetyHome_remove_ads.lpx",
     "output": "surge-modules/SafetyHome_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "555电影去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/555DY_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/555DY_remove_ads.lpx",
     "output": "surge-modules/555DY_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "12306去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/12306_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/12306_remove_ads.lpx",
     "output": "surge-modules/12306_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 21: Unconverted script line: request if ${url} ~= /^https:\\/\\/mobile\\.12306\\.cn\\/otsmobile\\/app\\/mgs\\/mgw\\.htm$/i then script(\"https://kelee.one/Resource/JavaScript/12306/12306_remove_ads.js\") with tag=\"移除12306应用内广告\""
+      "line 26: Unconverted script line: request if ${url} ~= /^https:\\/\\/mobile\\.12306\\.cn\\/otsmobile\\/app\\/mgs\\/mgw\\.htm$/i then script(\"https://hub.kelee.one/js/12306/12306_remove_ads.js\") with tag=\"移除12306应用内广告\""
     ]
   },
   {
     "name": "Apple天气增强",
-    "source": "https://kelee.one/Tool/Loon/Lpx/AppleWeatherEnhancer.lpx",
+    "source": "https://hub.kelee.one/plugins/AppleWeatherEnhancer.lpx",
     "output": "surge-modules/AppleWeatherEnhancer.sgmodule",
     "status": "needs-review",
     "warnings": [
@@ -88,14 +88,14 @@
   },
   {
     "name": "B612咔叽去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/SnowCamera_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/SnowCamera_remove_ads.lpx",
     "output": "surge-modules/SnowCamera_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "BoxJs",
-    "source": "https://kelee.one/Tool/Loon/Lpx/BoxJs.lpx",
+    "source": "https://hub.kelee.one/plugins/BoxJs.lpx",
     "output": "surge-modules/BoxJs.sgmodule",
     "status": "needs-review",
     "warnings": [
@@ -104,207 +104,207 @@
   },
   {
     "name": "CC直播去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/CCLive_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/CCLive_remove_ads.lpx",
     "output": "surge-modules/CCLive_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "DJ多多去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/DjDuoDuo_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/DjDuoDuo_remove_ads.lpx",
     "output": "surge-modules/DjDuoDuo_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 14: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.dianyinduoduo\\.com\\/v4\\/config\\.php\\?/i then script(\"https://kelee.one/Resource/JavaScript/DjDuoDuo/DjDuoDuo_remove_ads.js\") with tag=\"去广告\", requires_body=true"
+      "line 14: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.dianyinduoduo\\.com\\/v4\\/config\\.php\\?/i then script(\"https://hub.kelee.one/js/DjDuoDuo/DjDuoDuo_remove_ads.js\") with tag=\"去广告\", requires_body=true"
     ]
   },
   {
     "name": "Dlabel云标签去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Dlabel_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Dlabel_remove_ads.lpx",
     "output": "surge-modules/Dlabel_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "DNS防泄露",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx",
+    "source": "https://hub.kelee.one/plugins/Prevent_DNS_Leaks.lpx",
     "output": "surge-modules/Prevent_DNS_Leaks.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "DREAME去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/DREAME_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/DREAME_remove_ads.lpx",
     "output": "surge-modules/DREAME_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "ECOVACS HOME去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/EcovacsHome_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/EcovacsHome_remove_ads.lpx",
     "output": "surge-modules/EcovacsHome_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "e充电去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/EasyCharge_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/EasyCharge_remove_ads.lpx",
     "output": "surge-modules/EasyCharge_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "Fileball网盘挂载",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Fileball_mount.lpx",
+    "source": "https://hub.kelee.one/plugins/Fileball_mount.lpx",
     "output": "surge-modules/Fileball_mount.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 14: Unconverted script line: request if ${url} ~= /^http:\\/\\/(aliyun|quark|pikpak)\\.example\\.com/i then script(\"https://kelee.one/Resource/JavaScript/Fileball/Fileball_mount.js\") with tag=\"三合一网盘挂载\", requires_body=true"
+      "line 15: Unconverted script line: request if ${url} ~= /^http:\\/\\/(aliyun|quark|pikpak)\\.example\\.com/i then script(\"https://hub.kelee.one/js/Fileball/Fileball_mount.js\") with tag=\"三合一网盘挂载\", requires_body=true"
     ]
   },
   {
     "name": "Follow每日签到",
-    "source": "https://kelee.one/Tool/Loon/Lpx/FollowRSS_checkin.lpx",
+    "source": "https://hub.kelee.one/plugins/FollowRSS_checkin.lpx",
     "output": "surge-modules/FollowRSS_checkin.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 19: Script line does not contain script-path: cron ${cron} then script(\"https://kelee.one/Resource/JavaScript/FollowRSS/FollowRSS_checkin.js\", {${token}, ${cookie}}) with tag=\"Follow每日签到\", timeout=120"
+      "line 20: Script line does not contain script-path: cron ${cron} then script(\"https://hub.kelee.one/js/FollowRSS/FollowRSS_checkin.js\", {${token}, ${cookie}}) with tag=\"Follow每日签到\", timeout=120"
     ]
   },
   {
     "name": "Foodie去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Foodie_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Foodie_remove_ads.lpx",
     "output": "surge-modules/Foodie_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "Google搜索重定向",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Google.lpx",
+    "source": "https://hub.kelee.one/plugins/Google.lpx",
     "output": "surge-modules/Google.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "Hong Kong Toolbar去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/HongKongToolbar_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/HongKongToolbar_remove_ads.lpx",
     "output": "surge-modules/HongKongToolbar_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "IPA工具箱助手",
-    "source": "https://kelee.one/Tool/Loon/Lpx/IPATool.lpx",
+    "source": "https://hub.kelee.one/plugins/IPATool.lpx",
     "output": "surge-modules/IPATool.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 14: Unconverted script line: request if ${url} ~= /^https:\\/\\/apple-api\\.com/i then script(\"https://kelee.one/Resource/JavaScript/IPATool/AppStoreAPI.js\") with tag=\"App Store API\", requires_body=true",
-      "line 16: Unconverted script line: request if ${url} ~= /^https:\\/\\/xiaobai\\.app/i then script(\"https://kelee.one/Resource/JavaScript/IPATool/Installer.js\") with tag=\"安装器\""
+      "line 14: Unconverted script line: request if ${url} ~= /^https:\\/\\/apple-api\\.com/i then script(\"https://hub.kelee.one/js/IPATool/AppStoreAPI.js\") with tag=\"App Store API\", requires_body=true",
+      "line 16: Unconverted script line: request if ${url} ~= /^https:\\/\\/xiaobai\\.app/i then script(\"https://hub.kelee.one/js/IPATool/Installer.js\") with tag=\"安装器\""
     ]
   },
   {
     "name": "IT之家去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/IThome_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/IThome_remove_ads.lpx",
     "output": "surge-modules/IThome_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 21: Unconverted script line: response if ${url} ~= /^https:\\/\\/napi\\.ithome\\.com\\/api\\/(news\\/indexv2\\/iphone\\/\\d+|topmenu\\/getfeeds\\?)/i then script(\"https://kelee.one/Resource/JavaScript/IThome/IThome_remove_ads.js\", {${removeAllBanners}, ${removePinnedArticles}}) with tag=\"IT之家去广告\", requires_body=true"
+      "line 21: Unconverted script line: response if ${url} ~= /^https:\\/\\/napi\\.ithome\\.com\\/api\\/(news\\/indexv2\\/iphone\\/\\d+|topmenu\\/getfeeds\\?)/i then script(\"https://hub.kelee.one/js/IThome/IThome_remove_ads.js\", {${removeAllBanners}, ${removePinnedArticles}}) with tag=\"IT之家去广告\", requires_body=true"
     ]
   },
   {
     "name": "Jump去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Jump_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Jump_remove_ads.lpx",
     "output": "surge-modules/Jump_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "Keep去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Keep_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Keep_remove_ads.lpx",
     "output": "surge-modules/Keep_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "KOOK去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/KOOK_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/KOOK_remove_ads.lpx",
     "output": "surge-modules/KOOK_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "Line去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Line_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Line_remove_ads.lpx",
     "output": "surge-modules/Line_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "OKOK去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/OKOK_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/OKOK_remove_ads.lpx",
     "output": "surge-modules/OKOK_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "PICOOC去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/PICOOC_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/PICOOC_remove_ads.lpx",
     "output": "surge-modules/PICOOC_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "Pinterest去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Pinterest_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Pinterest_remove_ads.lpx",
     "output": "surge-modules/Pinterest_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "QQ链接解锁",
-    "source": "https://kelee.one/Tool/Loon/Lpx/QQ_Redirect.lpx",
+    "source": "https://hub.kelee.one/plugins/QQ_Redirect.lpx",
     "output": "surge-modules/QQ_Redirect.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "QQ音乐去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/QQMusic_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/QQMusic_remove_ads.lpx",
     "output": "surge-modules/QQMusic_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "Reddit去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Reddit_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Reddit_remove_ads.lpx",
     "output": "surge-modules/Reddit_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "ReelShort去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/ReelShort_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/ReelShort_remove_ads.lpx",
     "output": "surge-modules/ReelShort_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "Roborock去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Roborock_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Roborock_remove_ads.lpx",
     "output": "surge-modules/Roborock_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "RQrun去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/RQrun_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/RQrun_remove_ads.lpx",
     "output": "surge-modules/RQrun_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "Script-Hub",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Script-Hub.lpx",
+    "source": "https://hub.kelee.one/plugins/Script-Hub.lpx",
     "output": "surge-modules/Script-Hub.sgmodule",
     "status": "needs-review",
     "warnings": [
@@ -316,47 +316,47 @@
   },
   {
     "name": "Sofascore去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Sofascore_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Sofascore_remove_ads.lpx",
     "output": "surge-modules/Sofascore_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "Soul去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Soul_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Soul_remove_ads.lpx",
     "output": "surge-modules/Soul_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 38: Unconverted script line: response if ${url} ~= /^https:\\/\\/(?:api-\\w+|chat-live|post)\\.soulapp\\.cn\\/(?:chat\\/limitInfo|chatroom\\/chatClassifyRoomList|homepage\\/diamond\\/position\\/info|v2\\/post\\/recSquare\\/subTabs|v6\\/planet\\/config)/i then script(\"https://kelee.one/Resource/JavaScript/Soul/Soul_remove_ads.js\") with tag=\"移除Soul广告\", requires_body=true"
+      "line 43: Unconverted script line: response if ${url} ~= /^https:\\/\\/(?:api-\\w+|chat-live|post)\\.soulapp\\.cn\\/(?:chat\\/limitInfo|chatroom\\/chatClassifyRoomList|homepage\\/diamond\\/position\\/info|v2\\/post\\/recSquare\\/subTabs|v6\\/planet\\/config)/i then script(\"https://hub.kelee.one/js/Soul/Soul_remove_ads.js\") with tag=\"移除Soul广告\", requires_body=true"
     ]
   },
   {
     "name": "Spotify去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Spotify_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Spotify_remove_ads.lpx",
     "output": "surge-modules/Spotify_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 26: Unconverted script line: response if ${url} ~= /^https:\\/\\/(?:\\w+-spclient|spclient\\.wg)\\.spotify\\.com(?::443)?\\/(?:bootstrap|user-customization-service)/i then script(\"https://kelee.one/Resource/JavaScript/Spotify/Spotify_remove_ads.js\", {${tab}, ${useractivity}}) with tag=\"Protobuf处理\", timeout=5, requires_body=true, binary_body_mode=true"
+      "line 28: Unconverted script line: response if ${url} ~= /^https:\\/\\/(?:\\w+-spclient|spclient\\.wg)\\.spotify\\.com(?::443)?\\/(?:bootstrap|user-customization-service)/i then script(\"https://hub.kelee.one/js/Spotify/Spotify_remove_ads.js\", {${tab}, ${useractivity}}) with tag=\"Protobuf处理\", timeout=5, requires_body=true, binary_body_mode=true"
     ]
   },
   {
     "name": "Spotify歌词增强",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Spotify_lyrics_translation.lpx",
+    "source": "https://hub.kelee.one/plugins/Spotify_lyrics_translation.lpx",
     "output": "surge-modules/Spotify_lyrics_translation.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 14: Unconverted script line: response if ${url} ~= /^https?:\\/\\/api\\.spotify\\.com\\/v1\\/tracks\\?/i then script(\"https://kelee.one/Resource/JavaScript/Spotify/Spotify_response.js\") with tag=\"跟踪响应·JSON\", requires_body=true",
-      "line 16: Unconverted script line: request if ${url} ~= /^https?:\\/\\/spclient\\.wg\\.spotify\\.com\\/color-lyrics\\/v2\\/track\\/(.+)\\?(.*)format=json/i then script(\"https://kelee.one/Resource/JavaScript/Spotify/Spotify_request.js\") with tag=\"歌词请求·JSON\", requires_body=true",
-      "line 17: Unconverted script line: request if ${url} ~= /^https?:\\/\\/spclient\\.wg\\.spotify\\.com\\/color-lyrics\\/v2\\/track\\/\\w+\\?(.*)/i then script(\"https://kelee.one/Resource/JavaScript/Spotify/Spotify_request.js\") with tag=\"歌词请求·Proto\", requires_body=true, binary_body_mode=true",
-      "line 19: Unconverted script line: response if ${url} ~= /^https?:\\/\\/spclient\\.wg\\.spotify\\.com\\/color-lyrics\\/v2\\/track\\/(.+)\\?(.*)format=json(.*)subtype=Translate/i then script(\"https://kelee.one/Resource/JavaScript/Spotify/Translate_response.js\") with tag=\"翻译歌词响应·JSON\", requires_body=true",
-      "line 20: Unconverted script line: response if ${url} ~= /^https?:\\/\\/spclient\\.wg\\.spotify\\.com\\/color-lyrics\\/v2\\/track\\/\\w+\\?(.*)subtype=Translate/i then script(\"https://kelee.one/Resource/JavaScript/Spotify/Translate_response.js\") with tag=\"翻译歌词响应·Proto\", requires_body=true, binary_body_mode=true",
-      "line 22: Unconverted script line: response if ${url} ~= /^https?:\\/\\/spclient\\.wg\\.spotify\\.com\\/color-lyrics\\/v2\\/track\\/(.+)\\?(.*)format=json(.*)subtype=External/i then script(\"https://kelee.one/Resource/JavaScript/Spotify/External_Lyrics_response.js\") with tag=\"外部歌词响应·JSON\", requires_body=true",
-      "line 23: Unconverted script line: response if ${url} ~= /^https?:\\/\\/spclient\\.wg\\.spotify\\.com\\/color-lyrics\\/v2\\/track\\/\\w+\\?(.*)subtype=External/i then script(\"https://kelee.one/Resource/JavaScript/Spotify/External_Lyrics_response.js\") with tag=\"外部歌词响应·Proto\", requires_body=true, binary_body_mode=true"
+      "line 14: Unconverted script line: response if ${url} ~= /^https?:\\/\\/api\\.spotify\\.com\\/v1\\/tracks\\?/i then script(\"https://hub.kelee.one/js/Spotify/Spotify_response.js\") with tag=\"跟踪响应·JSON\", requires_body=true",
+      "line 16: Unconverted script line: request if ${url} ~= /^https?:\\/\\/spclient\\.wg\\.spotify\\.com\\/color-lyrics\\/v2\\/track\\/(.+)\\?(.*)format=json/i then script(\"https://hub.kelee.one/js/Spotify/Spotify_request.js\") with tag=\"歌词请求·JSON\", requires_body=true",
+      "line 17: Unconverted script line: request if ${url} ~= /^https?:\\/\\/spclient\\.wg\\.spotify\\.com\\/color-lyrics\\/v2\\/track\\/\\w+\\?(.*)/i then script(\"https://hub.kelee.one/js/Spotify/Spotify_request.js\") with tag=\"歌词请求·Proto\", requires_body=true, binary_body_mode=true",
+      "line 19: Unconverted script line: response if ${url} ~= /^https?:\\/\\/spclient\\.wg\\.spotify\\.com\\/color-lyrics\\/v2\\/track\\/(.+)\\?(.*)format=json(.*)subtype=Translate/i then script(\"https://hub.kelee.one/js/Spotify/Translate_response.js\") with tag=\"翻译歌词响应·JSON\", requires_body=true",
+      "line 20: Unconverted script line: response if ${url} ~= /^https?:\\/\\/spclient\\.wg\\.spotify\\.com\\/color-lyrics\\/v2\\/track\\/\\w+\\?(.*)subtype=Translate/i then script(\"https://hub.kelee.one/js/Spotify/Translate_response.js\") with tag=\"翻译歌词响应·Proto\", requires_body=true, binary_body_mode=true",
+      "line 22: Unconverted script line: response if ${url} ~= /^https?:\\/\\/spclient\\.wg\\.spotify\\.com\\/color-lyrics\\/v2\\/track\\/(.+)\\?(.*)format=json(.*)subtype=External/i then script(\"https://hub.kelee.one/js/Spotify/External_Lyrics_response.js\") with tag=\"外部歌词响应·JSON\", requires_body=true",
+      "line 23: Unconverted script line: response if ${url} ~= /^https?:\\/\\/spclient\\.wg\\.spotify\\.com\\/color-lyrics\\/v2\\/track\\/\\w+\\?(.*)subtype=External/i then script(\"https://hub.kelee.one/js/Spotify/External_Lyrics_response.js\") with tag=\"外部歌词响应·Proto\", requires_body=true, binary_body_mode=true"
     ]
   },
   {
     "name": "Sub-Store",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Sub-Store.lpx",
+    "source": "https://hub.kelee.one/plugins/Sub-Store.lpx",
     "output": "surge-modules/Sub-Store.sgmodule",
     "status": "needs-review",
     "warnings": [
@@ -367,1838 +367,1838 @@
   },
   {
     "name": "Telegram重定向",
-    "source": "https://kelee.one/Tool/Loon/Lpx/TelegramRedirect.lpx",
+    "source": "https://hub.kelee.one/plugins/TelegramRedirect.lpx",
     "output": "surge-modules/TelegramRedirect.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "TeraBox去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/TeraBox_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/TeraBox_remove_ads.lpx",
     "output": "surge-modules/TeraBox_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "TestFlight地区解锁",
-    "source": "https://kelee.one/Tool/Loon/Lpx/TestFlightRegionUnlock.lpx",
+    "source": "https://hub.kelee.one/plugins/TestFlightRegionUnlock.lpx",
     "output": "surge-modules/TestFlightRegionUnlock.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "TubeMax去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/TubeMax_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/TubeMax_remove_ads.lpx",
     "output": "surge-modules/TubeMax_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "Tumblr去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Tumblr_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Tumblr_remove_ads.lpx",
     "output": "surge-modules/Tumblr_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "Uki去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Uki_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Uki_remove_ads.lpx",
     "output": "surge-modules/Uki_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 22: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.chenlongtech\\.cn\\/v\\d\\/lover\\/productList/i then script(\"https://kelee.one/Resource/JavaScript/Uki/Uki_remove_ads.js\") with tag=\"移除匹配卡横幅\", requires_body=true",
-      "line 24: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.chenlongtech\\.cn\\/v\\d\\/friends\\/closeFriend\\/home/i then script(\"https://kelee.one/Resource/JavaScript/Uki/Uki_remove_ads.js\") with tag=\"移除密友横幅\", requires_body=true",
-      "line 26: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.chenlongtech\\.cn\\/v\\d\\/party\\/config$/i then script(\"https://kelee.one/Resource/JavaScript/Uki/Uki_remove_ads.js\") with tag=\"移除娱乐页面横幅和悬浮窗配置\", requires_body=true",
-      "line 28: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.chenlongtech\\.cn\\/v1\\/post\\/fetchSearchRecommend$/i then script(\"https://kelee.one/Resource/JavaScript/Uki/Uki_remove_ads.js\") with tag=\"移除广场搜索填充词\", requires_body=true"
+      "line 28: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.chenlongtech\\.cn\\/v\\d\\/lover\\/productList/i then script(\"https://hub.kelee.one/js/Uki/Uki_remove_ads.js\") with tag=\"移除匹配卡横幅\", requires_body=true",
+      "line 31: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.chenlongtech\\.cn\\/v\\d\\/friends\\/closeFriend\\/home/i then script(\"https://hub.kelee.one/js/Uki/Uki_remove_ads.js\") with tag=\"移除密友横幅\", requires_body=true",
+      "line 34: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.chenlongtech\\.cn\\/v\\d\\/party\\/config$/i then script(\"https://hub.kelee.one/js/Uki/Uki_remove_ads.js\") with tag=\"移除娱乐页面横幅和悬浮窗配置\", requires_body=true",
+      "line 37: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.chenlongtech\\.cn\\/v1\\/post\\/fetchSearchRecommend$/i then script(\"https://hub.kelee.one/js/Uki/Uki_remove_ads.js\") with tag=\"移除广场搜索填充词\", requires_body=true"
     ]
   },
   {
     "name": "VVebo时间线修复",
-    "source": "https://kelee.one/Tool/Loon/Lpx/VVebo_repair.lpx",
+    "source": "https://hub.kelee.one/plugins/VVebo_repair.lpx",
     "output": "surge-modules/VVebo_repair.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 14: Unconverted script line: request if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/users\\/show\\?/i then script(\"https://kelee.one/Resource/JavaScript/VVebo/VVebo_repair.js\") with tag=\"修复时间线\"",
-      "line 16: Unconverted script line: request if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/statuses\\/user_timeline\\?/i then script(\"https://kelee.one/Resource/JavaScript/VVebo/VVebo_repair.js\") with tag=\"修复时间线\"",
-      "line 18: Unconverted script line: request if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/remind\\/unread_count\\?/i then script(\"https://kelee.one/Resource/JavaScript/VVebo/VVebo_repair.js\") with tag=\"修复时间线\"",
-      "line 20: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/profile\\/statuses\\/tab\\?/i then script(\"https://kelee.one/Resource/JavaScript/VVebo/VVebo_repair.js\") with tag=\"修复时间线\", requires_body=true",
-      "line 22: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/cardlist\\?/i then script(\"https://kelee.one/Resource/JavaScript/VVebo/VVebo_repair.js\") with tag=\"修复我的页面\", requires_body=true"
+      "line 14: Unconverted script line: request if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/users\\/show\\?/i then script(\"https://hub.kelee.one/js/VVebo/VVebo_repair.js\") with tag=\"修复时间线\"",
+      "line 16: Unconverted script line: request if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/statuses\\/user_timeline\\?/i then script(\"https://hub.kelee.one/js/VVebo/VVebo_repair.js\") with tag=\"修复时间线\"",
+      "line 18: Unconverted script line: request if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/remind\\/unread_count\\?/i then script(\"https://hub.kelee.one/js/VVebo/VVebo_repair.js\") with tag=\"修复时间线\"",
+      "line 20: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/profile\\/statuses\\/tab\\?/i then script(\"https://hub.kelee.one/js/VVebo/VVebo_repair.js\") with tag=\"修复时间线\", requires_body=true",
+      "line 22: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/cardlist\\?/i then script(\"https://hub.kelee.one/js/VVebo/VVebo_repair.js\") with tag=\"修复我的页面\", requires_body=true"
     ]
   },
   {
     "name": "WakeUp课程表去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/WakeupSchedule_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/WakeupSchedule_remove_ads.lpx",
     "output": "surge-modules/WakeupSchedule_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "WARP节点查询",
-    "source": "https://kelee.one/Tool/Loon/Lpx/WARP_Node_Query.lpx",
+    "source": "https://hub.kelee.one/plugins/WARP_Node_Query.lpx",
     "output": "surge-modules/WARP_Node_Query.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 14: Script line does not contain script-path: generic then script(\"https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/js/1.1.1.1.panel.js\") with tag=\"WARP · INFO\", img_url=\"icloud.circle.system\", timeout=10"
+      "line 15: Script line does not contain script-path: generic then script(\"https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/js/1.1.1.1.panel.js\") with tag=\"WARP · INFO\", img_url=\"icloud.circle.system\", timeout=10"
     ]
   },
   {
     "name": "WPS每日签到",
-    "source": "https://kelee.one/Tool/Loon/Lpx/WPS_checkin.lpx",
+    "source": "https://hub.kelee.one/plugins/WPS_checkin.lpx",
     "output": "surge-modules/WPS_checkin.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 22: Unconverted script line: request if ${url} ~= /^https:\\/\\/moapi\\.wps\\.cn\\/app\\/ios\\/v1\\/app$/i then script(\"https://kelee.one/Resource/JavaScript/WPS/WPS_checkin.js\") with enable=${CaptureCookie}, tag=\"捕获Cookie\", requires_body=true",
-      "line 24: Script line does not contain script-path: cron ${CRONEXP} then script(\"https://kelee.one/Resource/JavaScript/WPS/WPS_checkin.js\", {${AK}, ${SK}, ${MAX_RETRIES}}) with tag=\"WPS每日签到\", timeout=120"
+      "line 24: Unconverted script line: request if ${url} ~= /^https:\\/\\/moapi\\.wps\\.cn\\/app\\/ios\\/v1\\/app$/i then script(\"https://hub.kelee.one/js/WPS/WPS_checkin.js\") with enable=${CaptureCookie}, tag=\"捕获Cookie\", requires_body=true",
+      "line 27: Script line does not contain script-path: cron ${CRONEXP} then script(\"https://hub.kelee.one/js/WPS/WPS_checkin.js\", {${AK}, ${SK}, ${MAX_RETRIES}}) with tag=\"WPS每日签到\", timeout=120"
     ]
   },
   {
     "name": "YouTube去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/YouTube_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/YouTube_remove_ads.lpx",
     "output": "surge-modules/YouTube_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 21: Unconverted script line: response if ${url} ~= /^https:\\/\\/youtubei\\.googleapis\\.com\\/(youtubei\\/v1\\/(browse|next|player|search|reel\\/reel_watch_sequence|guide|account\\/get_setting|get_watch|log_event|config))(\\?(.*))?$/i then script(\"https://kelee.one/Resource/JavaScript/YouTube/YouTube_remove_ads/YouTube_remove_ads_response.js\", {${blockUpload}, ${blockShorts}, ${blockImmersive}, ${captionLang}, ${debug}}) with tag=\"YouTube去广告\", requires_body=true, binary_body_mode=true",
-      "line 23: Unconverted script line: request if ${url} ~= /^https?:\\/\\/[\\w-]+\\.googlevideo\\.com\\/initplayback.+&ack.*/i then script(\"https://kelee.one/Resource/JavaScript/YouTube/YouTube_remove_ads/YouTube_remove_ads_request.js\", {${captionLang}}) with tag=\"请求初始化\", requires_body=true, binary_body_mode=true",
-      "line 25: Unconverted script line: request if ${url} ~= /^https:\\/\\/youtubei\\.googleapis\\.com\\/youtubei\\/v1\\/log_event/i then script(\"https://kelee.one/Resource/JavaScript/YouTube/YouTube_remove_ads/YouTube_remove_ads_request.js\", {${blockUpload}, ${blockShorts}, ${blockImmersive}, ${captionLang}, ${debug}}) with tag=\"请求日志事件\", requires_body=true, binary_body_mode=true"
+      "line 21: Unconverted script line: response if ${url} ~= /^https:\\/\\/youtubei\\.googleapis\\.com\\/(youtubei\\/v1\\/(browse|next|player|search|reel\\/reel_watch_sequence|guide|account\\/get_setting|get_watch|log_event|config))(\\?(.*))?$/i then script(\"https://hub.kelee.one/js/YouTube/YouTube_remove_ads/YouTube_remove_ads_response.js\", {${blockUpload}, ${blockShorts}, ${blockImmersive}, ${captionLang}, ${debug}}) with tag=\"YouTube去广告\", requires_body=true, binary_body_mode=true",
+      "line 23: Unconverted script line: request if ${url} ~= /^https?:\\/\\/[\\w-]+\\.googlevideo\\.com\\/initplayback.+&ack.*/i then script(\"https://hub.kelee.one/js/YouTube/YouTube_remove_ads/YouTube_remove_ads_request.js\", {${captionLang}}) with tag=\"请求初始化\", requires_body=true, binary_body_mode=true",
+      "line 25: Unconverted script line: request if ${url} ~= /^https:\\/\\/youtubei\\.googleapis\\.com\\/youtubei\\/v1\\/log_event/i then script(\"https://hub.kelee.one/js/YouTube/YouTube_remove_ads/YouTube_remove_ads_request.js\", {${blockUpload}, ${blockShorts}, ${blockImmersive}, ${captionLang}, ${debug}}) with tag=\"请求日志事件\", requires_body=true, binary_body_mode=true"
     ]
   },
   {
     "name": "YouTube双语翻译",
-    "source": "https://kelee.one/Tool/Loon/Lpx/YouTubeSubtitlesTranslation.lpx",
+    "source": "https://hub.kelee.one/plugins/YouTubeSubtitlesTranslation.lpx",
     "output": "surge-modules/YouTubeSubtitlesTranslation.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 20: Unconverted script line: request if ${url} ~= /^https?:\\/\\/(www|m|tv)\\.youtube\\.com\\/youtubei\\/v1\\/player\\?(.*)/i then script(\"https://kelee.one/Resource/JavaScript/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_request.js\", {${Type}, ${AutoCC}, ${ShowOnly}, ${Position}}) with tag=\"JSON·YouTube播放器请求\", requires_body=true",
-      "line 21: Unconverted script line: response if ${url} ~= /^https?:\\/\\/(www|m|tv)\\.youtube\\.com\\/youtubei\\/v1\\/player\\?(.*)/i then script(\"https://kelee.one/Resource/JavaScript/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_response.js\", {${Type}, ${AutoCC}, ${ShowOnly}, ${Position}}) with tag=\"JSON·YouTube播放器响应\", requires_body=true",
-      "line 22: Unconverted script line: request if ${url} ~= /^https?:\\/\\/youtubei\\.googleapis\\.com\\/youtubei\\/v1\\/player\\?(.*)/i then script(\"https://kelee.one/Resource/JavaScript/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_request.js\", {${Type}, ${AutoCC}, ${ShowOnly}, ${Position}}) with tag=\"Proto·YouTube播放器请求\", requires_body=true, binary_body_mode=true",
-      "line 23: Unconverted script line: response if ${url} ~= /^https?:\\/\\/youtubei\\.googleapis\\.com\\/youtubei\\/v1\\/player\\?(.*)/i then script(\"https://kelee.one/Resource/JavaScript/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_response.js\", {${Type}, ${AutoCC}, ${ShowOnly}, ${Position}}) with tag=\"Proto·YouTube播放器响应.proto\", requires_body=true, binary_body_mode=true",
-      "line 24: Unconverted script line: response if ${url} ~= /^https?:\\/\\/youtubei\\.googleapis\\.com\\/youtubei\\/v1\\/get_watch\\?(.*)/i then script(\"https://kelee.one/Resource/JavaScript/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_response.js\", {${Type}, ${AutoCC}, ${ShowOnly}, ${Position}}) with tag=\"Proto·GetWatch响应\", requires_body=true, binary_body_mode=true",
-      "line 25: Unconverted script line: request if ${url} ~= /^https?:\\/\\/(www|m)\\.youtube\\.com\\/api\\/timedtext\\?(.*)/i then script(\"https://kelee.one/Resource/JavaScript/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_request.js\", {${Type}, ${AutoCC}, ${ShowOnly}, ${Position}}) with tag=\"YouTube定时文本请求\"",
-      "line 26: Unconverted script line: response if ${url} ~= /^https?:\\/\\/(www|m)\\.youtube\\.com\\/api\\/timedtext\\?(.*)subtype=(Official|External)/i then script(\"https://kelee.one/Resource/JavaScript/YouTube/YouTube_Subtitles_Translate/YouTube_Composite_Subtitles_response.js\") with tag=\"YouTube合成定时文本响应\", requires_body=true",
-      "line 27: Unconverted script line: response if ${url} ~= /^https?:\\/\\/(www|m)\\.youtube\\.com\\/api\\/timedtext\\?(.*)subtype=Translate/i then script(\"https://kelee.one/Resource/JavaScript/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_Translate_response.js\") with tag=\"YouTube翻译定时文本响应\", requires_body=true",
-      "line 29: Unconverted script line: request if ${url} ~= /^https?:\\/\\/music\\.youtube\\.com\\/youtubei\\/v1\\/browse\\?(.*)/i then script(\"https://kelee.one/Resource/JavaScript/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_request.js\", {${Type}, ${AutoCC}, ${ShowOnly}, ${Position}}) with tag=\"JSON·YouTube Music浏览请求\", requires_body=true",
-      "line 30: Unconverted script line: request if ${url} ~= /^https?:\\/\\/youtubei\\.googleapis\\.com\\/youtubei\\/v1\\/browse\\?(.*)/i then script(\"https://kelee.one/Resource/JavaScript/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_request.js\", {${Type}, ${AutoCC}, ${ShowOnly}, ${Position}}) with tag=\"Proto·YouTube Music浏览请求\", requires_body=true, binary_body_mode=true",
-      "line 31: Unconverted script line: response if ${url} ~= /^https?:\\/\\/music\\.youtube\\.com\\/youtubei\\/v1\\/browse\\?(.*)subtype=Translate/i then script(\"https://kelee.one/Resource/JavaScript/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_Translate_response.js\") with tag=\"JSON·YouTube Music翻译歌词响应\", requires_body=true",
-      "line 32: Unconverted script line: response if ${url} ~= /^https?:\\/\\/youtubei\\.googleapis\\.com\\/youtubei\\/v1\\/browse\\?(.*)subtype=Translate/i then script(\"https://kelee.one/Resource/JavaScript/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_Translate_response.js\") with tag=\"Proto·YouTube Music翻译歌词响应\", requires_body=true, binary_body_mode=true"
+      "line 21: Unconverted script line: request if ${url} ~= /^https?:\\/\\/(www|m|tv)\\.youtube\\.com\\/youtubei\\/v1\\/player\\?(.*)/i then script(\"https://hub.kelee.one/js/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_request.js\", {${Type}, ${AutoCC}, ${ShowOnly}, ${Position}}) with tag=\"JSON·YouTube播放器请求\", requires_body=true",
+      "line 22: Unconverted script line: response if ${url} ~= /^https?:\\/\\/(www|m|tv)\\.youtube\\.com\\/youtubei\\/v1\\/player\\?(.*)/i then script(\"https://hub.kelee.one/js/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_response.js\", {${Type}, ${AutoCC}, ${ShowOnly}, ${Position}}) with tag=\"JSON·YouTube播放器响应\", requires_body=true",
+      "line 23: Unconverted script line: request if ${url} ~= /^https?:\\/\\/youtubei\\.googleapis\\.com\\/youtubei\\/v1\\/player\\?(.*)/i then script(\"https://hub.kelee.one/js/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_request.js\", {${Type}, ${AutoCC}, ${ShowOnly}, ${Position}}) with tag=\"Proto·YouTube播放器请求\", requires_body=true, binary_body_mode=true",
+      "line 24: Unconverted script line: response if ${url} ~= /^https?:\\/\\/youtubei\\.googleapis\\.com\\/youtubei\\/v1\\/player\\?(.*)/i then script(\"https://hub.kelee.one/js/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_response.js\", {${Type}, ${AutoCC}, ${ShowOnly}, ${Position}}) with tag=\"Proto·YouTube播放器响应.proto\", requires_body=true, binary_body_mode=true",
+      "line 25: Unconverted script line: response if ${url} ~= /^https?:\\/\\/youtubei\\.googleapis\\.com\\/youtubei\\/v1\\/get_watch\\?(.*)/i then script(\"https://hub.kelee.one/js/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_response.js\", {${Type}, ${AutoCC}, ${ShowOnly}, ${Position}}) with tag=\"Proto·GetWatch响应\", requires_body=true, binary_body_mode=true",
+      "line 26: Unconverted script line: request if ${url} ~= /^https?:\\/\\/(www|m)\\.youtube\\.com\\/api\\/timedtext\\?(.*)/i then script(\"https://hub.kelee.one/js/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_request.js\", {${Type}, ${AutoCC}, ${ShowOnly}, ${Position}}) with tag=\"YouTube定时文本请求\"",
+      "line 27: Unconverted script line: response if ${url} ~= /^https?:\\/\\/(www|m)\\.youtube\\.com\\/api\\/timedtext\\?(.*)subtype=(Official|External)/i then script(\"https://hub.kelee.one/js/YouTube/YouTube_Subtitles_Translate/YouTube_Composite_Subtitles_response.js\") with tag=\"YouTube合成定时文本响应\", requires_body=true",
+      "line 28: Unconverted script line: response if ${url} ~= /^https?:\\/\\/(www|m)\\.youtube\\.com\\/api\\/timedtext\\?(.*)subtype=Translate/i then script(\"https://hub.kelee.one/js/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_Translate_response.js\") with tag=\"YouTube翻译定时文本响应\", requires_body=true",
+      "line 31: Unconverted script line: request if ${url} ~= /^https?:\\/\\/music\\.youtube\\.com\\/youtubei\\/v1\\/browse\\?(.*)/i then script(\"https://hub.kelee.one/js/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_request.js\", {${Type}, ${AutoCC}, ${ShowOnly}, ${Position}}) with tag=\"JSON·YouTube Music浏览请求\", requires_body=true",
+      "line 32: Unconverted script line: request if ${url} ~= /^https?:\\/\\/youtubei\\.googleapis\\.com\\/youtubei\\/v1\\/browse\\?(.*)/i then script(\"https://hub.kelee.one/js/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_request.js\", {${Type}, ${AutoCC}, ${ShowOnly}, ${Position}}) with tag=\"Proto·YouTube Music浏览请求\", requires_body=true, binary_body_mode=true",
+      "line 33: Unconverted script line: response if ${url} ~= /^https?:\\/\\/music\\.youtube\\.com\\/youtubei\\/v1\\/browse\\?(.*)subtype=Translate/i then script(\"https://hub.kelee.one/js/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_Translate_response.js\") with tag=\"JSON·YouTube Music翻译歌词响应\", requires_body=true",
+      "line 34: Unconverted script line: response if ${url} ~= /^https?:\\/\\/youtubei\\.googleapis\\.com\\/youtubei\\/v1\\/browse\\?(.*)subtype=Translate/i then script(\"https://hub.kelee.one/js/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_Translate_response.js\") with tag=\"Proto·YouTube Music翻译歌词响应\", requires_body=true, binary_body_mode=true"
     ]
   },
   {
     "name": "YY去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/YY_Voice_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/YY_Voice_remove_ads.lpx",
     "output": "surge-modules/YY_Voice_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "YY语音去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/YYVoiceTool_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/YYVoiceTool_remove_ads.lpx",
     "output": "surge-modules/YYVoiceTool_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "ZAKER去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/ZAKER_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/ZAKER_remove_ads.lpx",
     "output": "surge-modules/ZAKER_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "爱企查去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Aiinquiry_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Aiinquiry_remove_ads.lpx",
     "output": "surge-modules/Aiinquiry_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "爱奇艺去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/iQiYi_Video_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/iQiYi_Video_remove_ads.lpx",
     "output": "surge-modules/iQiYi_Video_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "阿里云盘去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/AliYunDrive_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/AliYunDrive_remove_ads.lpx",
     "output": "surge-modules/AliYunDrive_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 22: Unconverted script line: response if ${url} ~= /^https:\\/\\/(biz)?api\\.alipan\\.com\\/apps\\/v\\d\\/users?\\/home\\/(news|widgets)/i then script(\"https://kelee.one/Resource/JavaScript/AliYunDrive/AliYunDrive_remove_ads.js\") with tag=\"移除阿里云盘广告\", requires_body=true",
-      "line 23: Unconverted script line: response if ${url} ~= /^https:\\/\\/member\\.alipan\\.com\\/v1\\/users\\/onboard_list/i then script(\"https://kelee.one/Resource/JavaScript/AliYunDrive/AliYunDrive_remove_ads.js\") with tag=\"移除阿里云盘广告\", requires_body=true"
+      "line 24: Unconverted script line: response if ${url} ~= /^https:\\/\\/(biz)?api\\.alipan\\.com\\/apps\\/v\\d\\/users?\\/home\\/(news|widgets)/i then script(\"https://hub.kelee.one/js/AliYunDrive/AliYunDrive_remove_ads.js\") with tag=\"移除阿里云盘广告\", requires_body=true",
+      "line 25: Unconverted script line: response if ${url} ~= /^https:\\/\\/member\\.alipan\\.com\\/v1\\/users\\/onboard_list/i then script(\"https://hub.kelee.one/js/AliYunDrive/AliYunDrive_remove_ads.js\") with tag=\"移除阿里云盘广告\", requires_body=true"
     ]
   },
   {
     "name": "百度地图去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/BaiduMap_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/BaiduMap_remove_ads.lpx",
     "output": "surge-modules/BaiduMap_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "百度翻译去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/BaiduTranslate_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/BaiduTranslate_remove_ads.lpx",
     "output": "surge-modules/BaiduTranslate_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "百度输入法去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Baidu_input_method_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Baidu_input_method_remove_ads.lpx",
     "output": "surge-modules/Baidu_input_method_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 24: Unconverted script line: response if ${url} ~= /^https?:\\/\\/mime\\.baidu\\.com\\/(imrobot\\/v1\\/pub\\/relation\\/get_robot_list|v5\\/custom_page\\/(layout|getdata))/i then script(\"https://kelee.one/Resource/JavaScript/Baidu_input_method/Baidu_input_method_remove_ads.js\") with tag=\"百度输入法去广告\", requires_body=true"
+      "line 28: Unconverted script line: response if ${url} ~= /^https?:\\/\\/mime\\.baidu\\.com\\/(imrobot\\/v1\\/pub\\/relation\\/get_robot_list|v5\\/custom_page\\/(layout|getdata))/i then script(\"https://hub.kelee.one/js/Baidu_input_method/Baidu_input_method_remove_ads.js\") with tag=\"百度输入法去广告\", requires_body=true"
     ]
   },
   {
     "name": "百度贴吧去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Tieba_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Tieba_remove_ads.lpx",
     "output": "surge-modules/Tieba_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 49: Unconverted script line: response if ${url} ~= /^https?:\\/\\/tieba(?:c)?\\.baidu\\.com\\/c\\/(f\\/excellent\\/personalized|f\\/frs\\/page|b\\/ad\\/adBid|f\\/ad\\/getFeedAd|f\\/pb\\/page|f\\/frs\\/generalTabList)\\?cmd=\\d+&format=protobuf/i then script(\"https://kelee.one/Resource/JavaScript/Tieba/tieba-proto.js\", {${per_filter_video_thread}}) with tag=\"ProtoBuf处理\", timeout=10, requires_body=true, binary_body_mode=true"
+      "line 59: Unconverted script line: response if ${url} ~= /^https?:\\/\\/tieba(?:c)?\\.baidu\\.com\\/c\\/(f\\/excellent\\/personalized|f\\/frs\\/page|b\\/ad\\/adBid|f\\/ad\\/getFeedAd|f\\/pb\\/page|f\\/frs\\/generalTabList)\\?cmd=\\d+&format=protobuf/i then script(\"https://hub.kelee.one/js/Tieba/tieba-proto.js\", {${per_filter_video_thread}}) with tag=\"ProtoBuf处理\", timeout=10, requires_body=true, binary_body_mode=true"
     ]
   },
   {
     "name": "百度网盘去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/BaiduNetDisk_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/BaiduNetDisk_remove_ads.lpx",
     "output": "surge-modules/BaiduNetDisk_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "百度网页去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/BaiduSearchWebpage_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/BaiduSearchWebpage_remove_ads.lpx",
     "output": "surge-modules/BaiduSearchWebpage_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 14: Unconverted script line: response if ${url} ~= /^https?:\\/\\/(www|m)\\.baidu\\.com\\/?($|\\?from=\\w{8,9})/i then script(\"https://kelee.one/Resource/JavaScript/BaiduSearch/BaiduSearchHomePage_remove_ads.js\") with tag=\"移除百度搜索首页信息流广告\", requires_body=true"
+      "line 14: Unconverted script line: response if ${url} ~= /^https?:\\/\\/(www|m)\\.baidu\\.com\\/?($|\\?from=\\w{8,9})/i then script(\"https://hub.kelee.one/js/BaiduSearch/BaiduSearchHomePage_remove_ads.js\") with tag=\"移除百度搜索首页信息流广告\", requires_body=true"
     ]
   },
   {
     "name": "百度文库去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/BaiduWenku_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/BaiduWenku_remove_ads.lpx",
     "output": "surge-modules/BaiduWenku_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "宝宝树孕育去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/BabyTree_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/BabyTree_remove_ads.lpx",
     "output": "surge-modules/BabyTree_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 21: Unconverted script line: response if ${url} ~= /^http:\\/\\/api\\.babytree\\.com\\/bafconfigcenter_intf\\/config\\/get\\?/i then script(\"https://kelee.one/Resource/JavaScript/BabyTree/BabyTree_remove_ads.js\") with tag=\"调整整体配置\", requires_body=true",
-      "line 22: Unconverted script line: response if ${url} ~= /^http:\\/\\/go\\.babytree\\.com\\/go_pregnancy\\/api\\/(app_index\\/get_app_tab|cms_column\\/get_column_list|feeds\\/get_index_feeds_list|user\\/get_user_info)\\?/i then script(\"https://kelee.one/Resource/JavaScript/BabyTree/BabyTree_remove_ads.js\") with tag=\"移除各页面推广\", requires_body=true",
-      "line 23: Unconverted script line: response if ${url} ~= /^http:\\/\\/go\\.babytree\\.com\\/go_search\\/api\\/mobile_search_new\\/search_index/i then script(\"https://kelee.one/Resource/JavaScript/BabyTree/BabyTree_remove_ads.js\") with tag=\"移除搜索列表推广\", requires_body=true"
+      "line 27: Unconverted script line: response if ${url} ~= /^http:\\/\\/api\\.babytree\\.com\\/bafconfigcenter_intf\\/config\\/get\\?/i then script(\"https://hub.kelee.one/js/BabyTree/BabyTree_remove_ads.js\") with tag=\"调整整体配置\", requires_body=true",
+      "line 29: Unconverted script line: response if ${url} ~= /^http:\\/\\/go\\.babytree\\.com\\/go_pregnancy\\/api\\/(app_index\\/get_app_tab|cms_column\\/get_column_list|feeds\\/get_index_feeds_list|user\\/get_user_info)\\?/i then script(\"https://hub.kelee.one/js/BabyTree/BabyTree_remove_ads.js\") with tag=\"移除各页面推广\", requires_body=true",
+      "line 31: Unconverted script line: response if ${url} ~= /^http:\\/\\/go\\.babytree\\.com\\/go_search\\/api\\/mobile_search_new\\/search_index/i then script(\"https://hub.kelee.one/js/BabyTree/BabyTree_remove_ads.js\") with tag=\"移除搜索列表推广\", requires_body=true"
     ]
   },
   {
     "name": "贝壳找房去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Beike_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Beike_remove_ads.lpx",
     "output": "surge-modules/Beike_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "哔哩哔哩漫画去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/BiliComic_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/BiliComic_remove_ads.lpx",
     "output": "surge-modules/BiliComic_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 27: Unconverted script line: response if ${url} ~= /^https:\\/\\/manga\\.bilibili\\.com\\/twirp\\/comic\\.v\\d\\.Comic\\/GetClassPageAllTabs/i then script(\"https://kelee.one/Resource/JavaScript/BiliComic/BiliComic_remove_ads.js\") with tag=\"移除顶部标签\", requires_body=true",
-      "line 28: Unconverted script line: response if ${url} ~= /^https:\\/\\/manga\\.bilibili\\.com\\/twirp\\/user\\.v\\d\\.User\\/UCenterConf/i then script(\"https://kelee.one/Resource/JavaScript/BiliComic/BiliComic_remove_ads.js\") with tag=\"精简我的页面\", requires_body=true"
+      "line 38: Unconverted script line: response if ${url} ~= /^https:\\/\\/manga\\.bilibili\\.com\\/twirp\\/comic\\.v\\d\\.Comic\\/GetClassPageAllTabs/i then script(\"https://hub.kelee.one/js/BiliComic/BiliComic_remove_ads.js\") with tag=\"移除顶部标签\", requires_body=true",
+      "line 40: Unconverted script line: response if ${url} ~= /^https:\\/\\/manga\\.bilibili\\.com\\/twirp\\/user\\.v\\d\\.User\\/UCenterConf/i then script(\"https://hub.kelee.one/js/BiliComic/BiliComic_remove_ads.js\") with tag=\"精简我的页面\", requires_body=true"
     ]
   },
   {
     "name": "哔哩哔哩去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Bilibili_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Bilibili_remove_ads.lpx",
     "output": "surge-modules/Bilibili_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 68: Unconverted script line: request if ${url} ~= /^https:\\/\\/(?:grpc\\.biliapi\\.net|app\\.bilibili\\.com)\\/bilibili\\.community\\.service\\.dm\\.v1\\.DM\\/DmSegMobile$/i then script(\"https://kelee.one/Resource/JavaScript/Bilibili/Bilibili_proto_request_kokoryh.js\", {${logLevel}}) with enable=${sponsorBlock}, tag=\"空降助手\", timeout=10, requires_body=true, binary_body_mode=true",
-      "line 70: Unconverted script line: request if ${url} ~= /^https:\\/\\/(?:grpc\\.biliapi\\.net|app\\.bilibili\\.com)\\/bilibili\\.(?:app\\.viewunite\\.v1\\.View\\/View|main\\.community\\.reply\\.v1\\.Reply\\/MainList)$/i then script(\"https://kelee.one/Resource/JavaScript/Bilibili/Bilibili_proto_request_kokoryh.js\", {${purifyComment}, ${logLevel}}) with enable=${optimizeRequest}, tag=\"请求处理\", timeout=10, requires_body=true, binary_body_mode=true",
-      "line 72: Unconverted script line: response if ${url} ~= /^https:\\/\\/(grpc\\.biliapi\\.net|app\\.bilibili\\.com)\\/bilibili\\.(app\\.(show\\.v1\\.Popular\\/Index|dynamic\\.v2\\.Dynamic\\/DynAll|view(unite)?\\.v1\\.View\\/(View|ViewProgress|RelatesFeed|AIRelateAsync)|playurl\\.v1\\.PlayURL\\/PlayView|playerunite\\.v1\\.Player\\/PlayViewUnite)|polymer\\.app\\.search\\.v1\\.Search\\/SearchAll|community\\.service\\.dm\\.v1\\.DM\\/DmView|main\\.community\\.reply\\.v1\\.Reply\\/MainList|pgc\\.gateway\\.player\\.v2\\.PlayURL\\/PlayView)$/i then script(\"https://kelee.one/Resource/JavaScript/Bilibili/Bilibili_proto_response_kokoryh.js\", {${displayUpList}, ${purifyComment}, ${sponsorBlock}, ${logLevel}}) with tag=\"ProtoBuf处理\", requires_body=true, binary_body_mode=true",
-      "line 74: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.live\\.bilibili\\.com\\/xlive\\/(?:app-interface\\/v2\\/index\\/feed|app-room\\/v1\\/index\\/getInfoBy(?:Room|User))\\?/i then script(\"https://kelee.one/Resource/JavaScript/Bilibili/Bilibili_json_kokoryh.js\") with tag=\"移除直播间广告\", requires_body=true"
+      "line 86: Unconverted script line: request if ${url} ~= /^https:\\/\\/(?:grpc\\.biliapi\\.net|app\\.bilibili\\.com)\\/bilibili\\.community\\.service\\.dm\\.v1\\.DM\\/DmSegMobile$/i then script(\"https://hub.kelee.one/js/Bilibili/Bilibili_proto_request_kokoryh.js\", {${logLevel}}) with enable=${sponsorBlock}, tag=\"空降助手\", timeout=10, requires_body=true, binary_body_mode=true",
+      "line 89: Unconverted script line: request if ${url} ~= /^https:\\/\\/(?:grpc\\.biliapi\\.net|app\\.bilibili\\.com)\\/bilibili\\.(?:app\\.viewunite\\.v1\\.View\\/View|main\\.community\\.reply\\.v1\\.Reply\\/MainList)$/i then script(\"https://hub.kelee.one/js/Bilibili/Bilibili_proto_request_kokoryh.js\", {${purifyComment}, ${logLevel}}) with enable=${optimizeRequest}, tag=\"请求处理\", timeout=10, requires_body=true, binary_body_mode=true",
+      "line 92: Unconverted script line: response if ${url} ~= /^https:\\/\\/(grpc\\.biliapi\\.net|app\\.bilibili\\.com)\\/bilibili\\.(app\\.(show\\.v1\\.Popular\\/Index|dynamic\\.v2\\.Dynamic\\/DynAll|view(unite)?\\.v1\\.View\\/(View|ViewProgress|RelatesFeed|AIRelateAsync)|playurl\\.v1\\.PlayURL\\/PlayView|playerunite\\.v1\\.Player\\/PlayViewUnite)|polymer\\.app\\.search\\.v1\\.Search\\/SearchAll|community\\.service\\.dm\\.v1\\.DM\\/DmView|main\\.community\\.reply\\.v1\\.Reply\\/MainList|pgc\\.gateway\\.player\\.v2\\.PlayURL\\/PlayView)$/i then script(\"https://hub.kelee.one/js/Bilibili/Bilibili_proto_response_kokoryh.js\", {${displayUpList}, ${purifyComment}, ${sponsorBlock}, ${logLevel}}) with tag=\"ProtoBuf处理\", requires_body=true, binary_body_mode=true",
+      "line 95: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.live\\.bilibili\\.com\\/xlive\\/(?:app-interface\\/v2\\/index\\/feed|app-room\\/v1\\/index\\/getInfoBy(?:Room|User))\\?/i then script(\"https://hub.kelee.one/js/Bilibili/Bilibili_json_kokoryh.js\") with tag=\"移除直播间广告\", requires_body=true"
     ]
   },
   {
     "name": "比特球云盘去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/BitqiuPan_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/BitqiuPan_remove_ads.lpx",
     "output": "surge-modules/BitqiuPan_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "比心去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Bixin_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Bixin_remove_ads.lpx",
     "output": "surge-modules/Bixin_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 46: Unconverted script line: response if ${url} ~= /^https:\\/\\/gateway\\.hibixin\\.com\\/resource\\/v\\d\\/common\\/tab\\/query$/i then script(\"https://kelee.one/Resource/JavaScript/Bixin/common_tab.js\") with tag=\"精简首页标签\", requires_body=true",
-      "line 48: Unconverted script line: response if ${url} ~= /^https:\\/\\/gateway\\.hibixin\\.com\\/resource\\/v\\d\\/my\\/page$/i then script(\"https://kelee.one/Resource/JavaScript/Bixin/my_page.js\") with tag=\"精简我的页面\", requires_body=true"
+      "line 62: Unconverted script line: response if ${url} ~= /^https:\\/\\/gateway\\.hibixin\\.com\\/resource\\/v\\d\\/common\\/tab\\/query$/i then script(\"https://hub.kelee.one/js/Bixin/common_tab.js\") with tag=\"精简首页标签\", requires_body=true",
+      "line 65: Unconverted script line: response if ${url} ~= /^https:\\/\\/gateway\\.hibixin\\.com\\/resource\\/v\\d\\/my\\/page$/i then script(\"https://hub.kelee.one/js/Bixin/my_page.js\") with tag=\"精简我的页面\", requires_body=true"
     ]
   },
   {
     "name": "波点音乐去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/BodianMusic_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/BodianMusic_remove_ads.lpx",
     "output": "surge-modules/BodianMusic_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "薄荷健康去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/BooHee_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/BooHee_remove_ads.lpx",
     "output": "surge-modules/BooHee_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 33: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.boohee\\.com\\/meta-interface\\/v1\\/index\\/plaza-flow\\?/i then script(\"https://kelee.one/Resource/JavaScript/BooHee/BooHee_remove_ads.js\") with tag=\"移除广场推荐页面横幅\", requires_body=true"
+      "line 43: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.boohee\\.com\\/meta-interface\\/v1\\/index\\/plaza-flow\\?/i then script(\"https://hub.kelee.one/js/BooHee/BooHee_remove_ads.js\") with tag=\"移除广场推荐页面横幅\", requires_body=true"
     ]
   },
   {
     "name": "菜鸟去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Cainiao_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Cainiao_remove_ads.lpx",
     "output": "surge-modules/Cainiao_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "财新去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/CaixinMedia_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/CaixinMedia_remove_ads.lpx",
     "output": "surge-modules/CaixinMedia_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 24: Unconverted script line: response if ${url} ~= /^https:\\/\\/entities\\.caixin\\.com\\/api\\/dataplus\\/columns/i then script(\"https://kelee.one/Resource/JavaScript/CaixinMedia/CaixinMedia_remove_ads.js\") with tag=\"移除财新数据通广告\", requires_body=true",
-      "line 26: Unconverted script line: response if ${url} ~= /^https:\\/\\/gateway\\.caixin\\.com\\/api\\/app-api\\/(caixinapp\\/appinfo|search\\/getkeyword)/i then script(\"https://kelee.one/Resource/JavaScript/CaixinMedia/CaixinMedia_remove_ads.js\") with tag=\"移除文末广告\", requires_body=true",
-      "line 28: Unconverted script line: response if ${url} ~= /^https:\\/\\/gateway\\.caixin\\.com\\/api\\/app-content\\/fm\\/index\\/list\\?/i then script(\"https://kelee.one/Resource/JavaScript/CaixinMedia/CaixinMedia_remove_ads.js\") with tag=\"移除财新FM广告\", requires_body=true",
-      "line 30: Unconverted script line: response if ${url} ~= /^https:\\/\\/gg\\.caixin\\.com\\/s\\?z=caixin&op=\\d/i then script(\"https://kelee.one/Resource/JavaScript/CaixinMedia/CaixinMedia_remove_ads.js\") with tag=\"移除开屏广告\", requires_body=true",
-      "line 32: Unconverted script line: response if ${url} ~= /^https:\\/\\/mappsv5\\.caixin\\.com\\/articlev5\\/\\d+\\/\\d+\\.json$/i then script(\"https://kelee.one/Resource/JavaScript/CaixinMedia/CaixinMedia_remove_ads.js\") with tag=\"移除正文广告\", requires_body=true",
-      "line 33: Unconverted script line: response if ${url} ~= /^https:\\/\\/mapps?v5\\.caixin\\.com\\/(channelv5\\/list|\\/?index_page_v5\\/)\\w+/i then script(\"https://kelee.one/Resource/JavaScript/CaixinMedia/CaixinMedia_remove_ads.js\") with tag=\"移除正文广告\", requires_body=true"
+      "line 29: Unconverted script line: response if ${url} ~= /^https:\\/\\/entities\\.caixin\\.com\\/api\\/dataplus\\/columns/i then script(\"https://hub.kelee.one/js/CaixinMedia/CaixinMedia_remove_ads.js\") with tag=\"移除财新数据通广告\", requires_body=true",
+      "line 32: Unconverted script line: response if ${url} ~= /^https:\\/\\/gateway\\.caixin\\.com\\/api\\/app-api\\/(caixinapp\\/appinfo|search\\/getkeyword)/i then script(\"https://hub.kelee.one/js/CaixinMedia/CaixinMedia_remove_ads.js\") with tag=\"移除文末广告\", requires_body=true",
+      "line 35: Unconverted script line: response if ${url} ~= /^https:\\/\\/gateway\\.caixin\\.com\\/api\\/app-content\\/fm\\/index\\/list\\?/i then script(\"https://hub.kelee.one/js/CaixinMedia/CaixinMedia_remove_ads.js\") with tag=\"移除财新FM广告\", requires_body=true",
+      "line 38: Unconverted script line: response if ${url} ~= /^https:\\/\\/gg\\.caixin\\.com\\/s\\?z=caixin&op=\\d/i then script(\"https://hub.kelee.one/js/CaixinMedia/CaixinMedia_remove_ads.js\") with tag=\"移除开屏广告\", requires_body=true",
+      "line 41: Unconverted script line: response if ${url} ~= /^https:\\/\\/mappsv5\\.caixin\\.com\\/articlev5\\/\\d+\\/\\d+\\.json$/i then script(\"https://hub.kelee.one/js/CaixinMedia/CaixinMedia_remove_ads.js\") with tag=\"移除正文广告\", requires_body=true",
+      "line 42: Unconverted script line: response if ${url} ~= /^https:\\/\\/mapps?v5\\.caixin\\.com\\/(channelv5\\/list|\\/?index_page_v5\\/)\\w+/i then script(\"https://hub.kelee.one/js/CaixinMedia/CaixinMedia_remove_ads.js\") with tag=\"移除正文广告\", requires_body=true"
     ]
   },
   {
     "name": "彩云天气去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/ColorfulClouds_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/ColorfulClouds_remove_ads.lpx",
     "output": "surge-modules/ColorfulClouds_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 23: Unconverted script line: response if ${url} ~= /^https:\\/\\/(wrapper\\.cyapi\\.cn|api\\.caiyunapp\\.com|cdn-w\\.caiyunapp\\.com)\\/v1\\/activity\\?/i then script(\"https://kelee.one/Resource/JavaScript/ColorfulClouds/ColorfulClouds_remove_ads.js\") with tag=\"彩云天气去广告\", requires_body=true"
+      "line 23: Unconverted script line: response if ${url} ~= /^https:\\/\\/(wrapper\\.cyapi\\.cn|api\\.caiyunapp\\.com|cdn-w\\.caiyunapp\\.com)\\/v1\\/activity\\?/i then script(\"https://hub.kelee.one/js/ColorfulClouds/ColorfulClouds_remove_ads.js\") with tag=\"彩云天气去广告\", requires_body=true"
     ]
   },
   {
     "name": "测测去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Cece_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Cece_remove_ads.lpx",
     "output": "surge-modules/Cece_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "超级课程表去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/MyFriday_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/MyFriday_remove_ads.lpx",
     "output": "surge-modules/MyFriday_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "车来了去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Chelaile_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Chelaile_remove_ads.lpx",
     "output": "surge-modules/Chelaile_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 34: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.chelaile\\.net\\.cn\\/bus-side\\/appToggle\\/getStatus\\?/i then script(\"https://kelee.one/Resource/JavaScript/Chelaile/Chelaile_remove_ads.js\") with tag=\"清洗配置\", requires_body=true"
+      "line 44: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.chelaile\\.net\\.cn\\/bus-side\\/appToggle\\/getStatus\\?/i then script(\"https://hub.kelee.one/js/Chelaile/Chelaile_remove_ads.js\") with tag=\"清洗配置\", requires_body=true"
     ]
   },
   {
     "name": "成分喵去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/ChengFenMiao_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/ChengFenMiao_remove_ads.lpx",
     "output": "surge-modules/ChengFenMiao_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "创维智慧云去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/SkyworthDigitalPicamera_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/SkyworthDigitalPicamera_remove_ads.lpx",
     "output": "surge-modules/SkyworthDigitalPicamera_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "触站去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Chuzhan_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Chuzhan_remove_ads.lpx",
     "output": "surge-modules/Chuzhan_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "磁力宅播放器去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/XFuse_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/XFuse_remove_ads.lpx",
     "output": "surge-modules/XFuse_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "代理链路检测",
-    "source": "https://kelee.one/Tool/Loon/Lpx/NodeLinkCheck.lpx",
+    "source": "https://hub.kelee.one/plugins/NodeLinkCheck.lpx",
     "output": "surge-modules/NodeLinkCheck.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 14: Script line does not contain script-path: generic then script(\"https://kelee.one/Resource/JavaScript/NodeLinkCheck/NodeLinkCheck.js\") with tag=\"代理链路检测\", img_url=\"link.circle.system\""
+      "line 14: Script line does not contain script-path: generic then script(\"https://hub.kelee.one/js/NodeLinkCheck/NodeLinkCheck.js\") with tag=\"代理链路检测\", img_url=\"link.circle.system\""
     ]
   },
   {
     "name": "大麦去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Damai_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Damai_remove_ads.lpx",
     "output": "surge-modules/Damai_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "大姨妈月经期助手去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Dayima_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Dayima_remove_ads.lpx",
     "output": "surge-modules/Dayima_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "得间小说去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/iReaderDejian_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/iReaderDejian_remove_ads.lpx",
     "output": "surge-modules/iReaderDejian_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "得物去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Dewu_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Dewu_remove_ads.lpx",
     "output": "surge-modules/Dewu_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "滴答出行去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/DidaPincheTaxi_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/DidaPincheTaxi_remove_ads.lpx",
     "output": "surge-modules/DidaPincheTaxi_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "滴滴去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/DiDi_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/DiDi_remove_ads.lpx",
     "output": "surge-modules/DiDi_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "叮咚买菜去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/DingdongMaicai_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/DingdongMaicai_remove_ads.lpx",
     "output": "surge-modules/DingdongMaicai_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "豆瓣去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/DouBan_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/DouBan_remove_ads.lpx",
     "output": "surge-modules/DouBan_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "豆瓣阅读去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/DoubanRead_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/DoubanRead_remove_ads.lpx",
     "output": "surge-modules/DoubanRead_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "斗鱼去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Douyu_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Douyu_remove_ads.lpx",
     "output": "surge-modules/Douyu_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 30: Unconverted script line: response if ${url} ~= /^https:\\/\\/apiv2\\.douyucdn\\.cn\\/mgapi\\/livenc\\/home\\/getRecV3/i then script(\"https://kelee.one/Resource/JavaScript/Douyu/Douyu_remove_ads.js\") with tag=\"移除首页轮播图和视频流广告\", requires_body=true"
+      "line 37: Unconverted script line: response if ${url} ~= /^https:\\/\\/apiv2\\.douyucdn\\.cn\\/mgapi\\/livenc\\/home\\/getRecV3/i then script(\"https://hub.kelee.one/js/Douyu/Douyu_remove_ads.js\") with tag=\"移除首页轮播图和视频流广告\", requires_body=true"
     ]
   },
   {
     "name": "堆糖去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/DuiTang_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/DuiTang_remove_ads.lpx",
     "output": "surge-modules/DuiTang_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "多屏互动去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/TCLnScreen_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/TCLnScreen_remove_ads.lpx",
     "output": "surge-modules/TCLnScreen_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "番茄小说去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/DragonRead_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/DragonRead_remove_ads.lpx",
     "output": "surge-modules/DragonRead_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "帆书去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/KebidaDushu_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/KebidaDushu_remove_ads.lpx",
     "output": "surge-modules/KebidaDushu_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 25: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/chief-orch\\/home\\/bookPortal\\/v105\\/category/i then script(\"https://kelee.one/Resource/JavaScript/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true",
-      "line 26: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/abtest-front\\/banner-modular\\/get/i then script(\"https://kelee.one/Resource/JavaScript/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true",
-      "line 27: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/resource-orchestration-system\\/book\\/channel\\/v100\\/info/i then script(\"https://kelee.one/Resource/JavaScript/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true",
-      "line 28: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/fs-member\\/user\\/profile\\/v100\\/detail/i then script(\"https://kelee.one/Resource/JavaScript/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true",
-      "line 29: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/chief-orch\\/home\\/bookPortal\\/v111\\/forApp/i then script(\"https://kelee.one/Resource/JavaScript/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true",
-      "line 30: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/sns-orchestration-system\\/homePage\\/api\\/v100\\/myPage/i then script(\"https://kelee.one/Resource/JavaScript/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true",
-      "line 31: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/task-orchestration\\/taskCenter\\/api\\/v101\\/taskList/i then script(\"https://kelee.one/Resource/JavaScript/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true",
-      "line 32: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/resource-orchestration-system\\/book\\/v101\\/content/i then script(\"https://kelee.one/Resource/JavaScript/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true",
-      "line 33: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/user-orchestration\\/user\\/api\\/v101\\/ceiltip/i then script(\"https://kelee.one/Resource/JavaScript/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true"
+      "line 26: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/chief-orch\\/home\\/bookPortal\\/v105\\/category/i then script(\"https://hub.kelee.one/js/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true",
+      "line 27: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/abtest-front\\/banner-modular\\/get/i then script(\"https://hub.kelee.one/js/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true",
+      "line 28: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/resource-orchestration-system\\/book\\/channel\\/v100\\/info/i then script(\"https://hub.kelee.one/js/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true",
+      "line 29: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/fs-member\\/user\\/profile\\/v100\\/detail/i then script(\"https://hub.kelee.one/js/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true",
+      "line 30: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/chief-orch\\/home\\/bookPortal\\/v111\\/forApp/i then script(\"https://hub.kelee.one/js/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true",
+      "line 31: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/sns-orchestration-system\\/homePage\\/api\\/v100\\/myPage/i then script(\"https://hub.kelee.one/js/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true",
+      "line 32: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/task-orchestration\\/taskCenter\\/api\\/v101\\/taskList/i then script(\"https://hub.kelee.one/js/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true",
+      "line 33: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/resource-orchestration-system\\/book\\/v101\\/content/i then script(\"https://hub.kelee.one/js/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true",
+      "line 34: Unconverted script line: response if ${url} ~= /^https?:\\/\\/g[a-z0-9-]+\\.dushu365\\.com\\/user-orchestration\\/user\\/api\\/v101\\/ceiltip/i then script(\"https://hub.kelee.one/js/KebidaDushu/KebidaDushu_remove_ads.js\") with tag=\"帆书去广告\", requires_body=true"
     ]
   },
   {
     "name": "飞客去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/FlyerTea_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/FlyerTea_remove_ads.lpx",
     "output": "surge-modules/FlyerTea_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 20: Unconverted script line: response if ${url} ~= /^https:\\/\\/www\\.flyert\\.com\\.cn\\/api\\/mobile\\/index\\.php\\?version=5/i then script(\"https://kelee.one/Resource/JavaScript/FlyerTea/FlyerTea_remove_ads.js\") with tag=\"移除板块广告\", requires_body=true",
-      "line 21: Unconverted script line: response if ${url} ~= /^https:\\/\\/www\\.flyert\\.com\\.cn\\/api\\/mobile\\/index\\.php\\?module=plugin&id=k_misign:sign/i then script(\"https://kelee.one/Resource/JavaScript/FlyerTea/FlyerTea_remove_ads.js\") with tag=\"移除签到弹窗广告\", requires_body=true"
+      "line 25: Unconverted script line: response if ${url} ~= /^https:\\/\\/www\\.flyert\\.com\\.cn\\/api\\/mobile\\/index\\.php\\?version=5/i then script(\"https://hub.kelee.one/js/FlyerTea/FlyerTea_remove_ads.js\") with tag=\"移除板块广告\", requires_body=true",
+      "line 29: Unconverted script line: response if ${url} ~= /^https:\\/\\/www\\.flyert\\.com\\.cn\\/api\\/mobile\\/index\\.php\\?module=plugin&id=k_misign:sign/i then script(\"https://hub.kelee.one/js/FlyerTea/FlyerTea_remove_ads.js\") with tag=\"移除签到弹窗广告\", requires_body=true"
     ]
   },
   {
     "name": "飞猪旅行去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/TaobaoTravel_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/TaobaoTravel_remove_ads.lpx",
     "output": "surge-modules/TaobaoTravel_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "粉笔去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/FenBi_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/FenBi_remove_ads.lpx",
     "output": "surge-modules/FenBi_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "丰巢去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/FC_Box_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/FC_Box_remove_ads.lpx",
     "output": "surge-modules/FC_Box_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "凤凰新闻去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/ifengNews_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/ifengNews_remove_ads.lpx",
     "output": "surge-modules/ifengNews_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "风鸟去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/RiskBird_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/RiskBird_remove_ads.lpx",
     "output": "surge-modules/RiskBird_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 19: Unconverted script line: response if ${url} ~= /^https:\\/\\/m\\.riskbird\\.com\\/prod-qbb-api\\/query\\/person\\/personRecommend/i then script(\"https://kelee.one/Resource/JavaScript/RiskBird/RiskBird_remove_ads.js\") with tag=\"移除推荐老板\", requires_body=true"
+      "line 22: Unconverted script line: response if ${url} ~= /^https:\\/\\/m\\.riskbird\\.com\\/prod-qbb-api\\/query\\/person\\/personRecommend/i then script(\"https://hub.kelee.one/js/RiskBird/RiskBird_remove_ads.js\") with tag=\"移除推荐老板\", requires_body=true"
     ]
   },
   {
     "name": "纷玩岛去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/LiveLab_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/LiveLab_remove_ads.lpx",
     "output": "surge-modules/LiveLab_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "盖得排行去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/GuideRank_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/GuideRank_remove_ads.lpx",
     "output": "surge-modules/GuideRank_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "高德地图去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Amap_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Amap_remove_ads.lpx",
     "output": "surge-modules/Amap_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "稿定设计去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/GaoDing_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/GaoDing_remove_ads.lpx",
     "output": "surge-modules/GaoDing_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "海雀去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/AlcidaeVideo_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/AlcidaeVideo_remove_ads.lpx",
     "output": "surge-modules/AlcidaeVideo_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "哈罗去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/EasyBike_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/EasyBike_remove_ads.lpx",
     "output": "surge-modules/EasyBike_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 14: Unconverted script line: response if ${url} ~= /^https:\\/\\/mobileconfig-gateway\\.hellobike\\.com\\/api$/i then script(\"https://kelee.one/Resource/JavaScript/EasyBike/mobileconfig-gateway.js\") with tag=\"去广告\", requires_body=true"
+      "line 14: Unconverted script line: response if ${url} ~= /^https:\\/\\/mobileconfig-gateway\\.hellobike\\.com\\/api$/i then script(\"https://hub.kelee.one/js/EasyBike/mobileconfig-gateway.js\") with tag=\"去广告\", requires_body=true"
     ]
   },
   {
     "name": "航旅纵横去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Umetrip_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Umetrip_remove_ads.lpx",
     "output": "surge-modules/Umetrip_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 17: Unconverted script line: response if ${url} ~= /^http?:\\/\\/(114\\.115\\.217\\.129)|(home\\.umetrip\\.com)\\/gateway\\/api\\/umetrip\\/native$/i then script(\"https://kelee.one/Resource/JavaScript/Umetrip/Umetrip_remove_ads.js\") with tag=\"移除首页广告\""
+      "line 17: Unconverted script line: response if ${url} ~= /^http?:\\/\\/(114\\.115\\.217\\.129)|(home\\.umetrip\\.com)\\/gateway\\/api\\/umetrip\\/native$/i then script(\"https://hub.kelee.one/js/Umetrip/Umetrip_remove_ads.js\") with tag=\"移除首页广告\""
     ]
   },
   {
     "name": "好轻去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/YunmaiScale_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/YunmaiScale_remove_ads.lpx",
     "output": "surge-modules/YunmaiScale_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "盒马去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/MrHema_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/MrHema_remove_ads.lpx",
     "output": "surge-modules/MrHema_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "华尔街见闻去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/FinanceNews_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/FinanceNews_remove_ads.lpx",
     "output": "surge-modules/FinanceNews_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "华住会去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/HantingHotels_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/HantingHotels_remove_ads.lpx",
     "output": "surge-modules/HantingHotels_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "慧生活798去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/SmartLife_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/SmartLife_remove_ads.lpx",
     "output": "surge-modules/SmartLife_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "虎扑去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/HUPU_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/HUPU_remove_ads.lpx",
     "output": "surge-modules/HUPU_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 24: Unconverted script line: response if ${url} ~= /^https:\\/\\/fairy\\.mobileapi\\.hupu\\.com\\/mang\\/preview\\/banners/i then script(\"https://kelee.one/Resource/JavaScript/HUPU/HUPU_remove_ads.js\") with tag=\"移除虎扑广告\", requires_body=true",
-      "line 25: Unconverted script line: response if ${url} ~= /^https:\\/\\/bbs\\.mobileapi\\.hupu\\.com\\/\\d\\/\\d\\.\\d\\.\\d+\\/bbsallapi\\/lego\\/data/i then script(\"https://kelee.one/Resource/JavaScript/HUPU/HUPU_remove_ads.js\") with tag=\"移除虎扑广告\", requires_body=true",
-      "line 26: Unconverted script line: response if ${url} ~= /^https:\\/\\/games\\.mobileapi\\.hupu\\.com\\/\\d\\/\\d\\.\\d\\.\\d+\\/buffer\\/hotList/i then script(\"https://kelee.one/Resource/JavaScript/HUPU/HUPU_remove_ads.js\") with tag=\"移除虎扑广告\", requires_body=true",
-      "line 27: Unconverted script line: response if ${url} ~= /^https:\\/\\/games\\.mobileapi\\.hupu\\.com\\/\\d\\/\\d\\.\\d\\.\\d+\\/bplapi\\/user\\/v1\\/more/i then script(\"https://kelee.one/Resource/JavaScript/HUPU/HUPU_remove_ads.js\") with tag=\"移除虎扑广告\", requires_body=true"
+      "line 24: Unconverted script line: response if ${url} ~= /^https:\\/\\/fairy\\.mobileapi\\.hupu\\.com\\/mang\\/preview\\/banners/i then script(\"https://hub.kelee.one/js/HUPU/HUPU_remove_ads.js\") with tag=\"移除虎扑广告\", requires_body=true",
+      "line 25: Unconverted script line: response if ${url} ~= /^https:\\/\\/bbs\\.mobileapi\\.hupu\\.com\\/\\d\\/\\d\\.\\d\\.\\d+\\/bbsallapi\\/lego\\/data/i then script(\"https://hub.kelee.one/js/HUPU/HUPU_remove_ads.js\") with tag=\"移除虎扑广告\", requires_body=true",
+      "line 26: Unconverted script line: response if ${url} ~= /^https:\\/\\/games\\.mobileapi\\.hupu\\.com\\/\\d\\/\\d\\.\\d\\.\\d+\\/buffer\\/hotList/i then script(\"https://hub.kelee.one/js/HUPU/HUPU_remove_ads.js\") with tag=\"移除虎扑广告\", requires_body=true",
+      "line 27: Unconverted script line: response if ${url} ~= /^https:\\/\\/games\\.mobileapi\\.hupu\\.com\\/\\d\\/\\d\\.\\d\\.\\d+\\/bplapi\\/user\\/v1\\/more/i then script(\"https://hub.kelee.one/js/HUPU/HUPU_remove_ads.js\") with tag=\"移除虎扑广告\", requires_body=true"
     ]
   },
   {
     "name": "虎嗅去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Huxiu_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Huxiu_remove_ads.lpx",
     "output": "surge-modules/Huxiu_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "驾考宝典去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/JiaKaoBaoDian_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/JiaKaoBaoDian_remove_ads.lpx",
     "output": "surge-modules/JiaKaoBaoDian_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "健康160去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/91160_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/91160_remove_ads.lpx",
     "output": "surge-modules/91160_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "剑网三无界去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/SeasunJX3_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/SeasunJX3_remove_ads.lpx",
     "output": "surge-modules/SeasunJX3_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "驾校一点通去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/JiaXiaoDrive_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/JiaXiaoDrive_remove_ads.lpx",
     "output": "surge-modules/JiaXiaoDrive_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "节点检测工具",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx",
+    "source": "https://hub.kelee.one/plugins/Node_detection_tool.lpx",
     "output": "surge-modules/Node_detection_tool.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 14: Script line does not contain script-path: generic then script(\"https://kelee.one/Resource/JavaScript/Node_detection_tool/NetworkEntryAndExitQueries.js\") with tag=\"入口落地查询\", img_url=\"globe.asia.australia.system\", timeout=10",
-      "line 15: Script line does not contain script-path: generic then script(\"https://kelee.one/Resource/JavaScript/Node_detection_tool/LocationDetection.js\") with tag=\"地理位置查询\", img_url=\"location.circle.system\", timeout=10",
-      "line 16: Script line does not contain script-path: generic then script(\"https://kelee.one/Resource/JavaScript/Node_detection_tool/NodeUnlockDetection.js\") with tag=\"节点解锁查询\", img_url=\"play.circle.system\", timeout=20"
+      "line 14: Script line does not contain script-path: generic then script(\"https://hub.kelee.one/js/Node_detection_tool/NetworkEntryAndExitQueries.js\") with tag=\"入口落地查询\", img_url=\"globe.asia.australia.system\", timeout=10",
+      "line 15: Script line does not contain script-path: generic then script(\"https://hub.kelee.one/js/Node_detection_tool/LocationDetection.js\") with tag=\"地理位置查询\", img_url=\"location.circle.system\", timeout=10",
+      "line 16: Script line does not contain script-path: generic then script(\"https://hub.kelee.one/js/Node_detection_tool/NodeUnlockDetection.js\") with tag=\"节点解锁查询\", img_url=\"play.circle.system\", timeout=20"
     ]
   },
   {
     "name": "京东比价",
-    "source": "https://kelee.one/Tool/Loon/Lpx/JD_Price.lpx",
+    "source": "https://hub.kelee.one/plugins/JD_Price.lpx",
     "output": "surge-modules/JD_Price.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 14: Unconverted script line: request if ${url} ~= /^https?:\\/\\/apapia-sqk-weblogic\\.manmanbuy\\.com\\/baoliao\\/center\\/menu$/i then script(\"https://kelee.one/Resource/JavaScript/JD/JD_Price.js\") with tag=\"捕获令牌\", timeout=10, requires_body=true",
-      "line 16: Unconverted script line: response if ${url} ~= /^https?:\\/\\/in\\.m\\.jd\\.com\\/product\\/graphext\\/\\d+\\.html/i then script(\"https://kelee.one/Resource/JavaScript/JD/JD_Price.js\") with tag=\"京东比价\", timeout=10, requires_body=true"
+      "line 14: Unconverted script line: request if ${url} ~= /^https?:\\/\\/apapia-sqk-weblogic\\.manmanbuy\\.com\\/baoliao\\/center\\/menu$/i then script(\"https://hub.kelee.one/js/JD/JD_Price.js\") with tag=\"捕获令牌\", timeout=10, requires_body=true",
+      "line 16: Unconverted script line: response if ${url} ~= /^https?:\\/\\/in\\.m\\.jd\\.com\\/product\\/graphext\\/\\d+\\.html/i then script(\"https://hub.kelee.one/js/JD/JD_Price.js\") with tag=\"京东比价\", timeout=10, requires_body=true"
     ]
   },
   {
     "name": "京东去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/JD_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/JD_remove_ads.lpx",
     "output": "surge-modules/JD_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 22: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.m\\.jd\\.com\\/client\\.action\\?functionId=(deliverLayer|getTabHomeInfo|myOrderInfo|orderTrackBusiness|personinfoBusiness|start|welcomeHome)/i then script(\"https://kelee.one/Resource/JavaScript/JD/JD_remove_ads.js\") with tag=\"移除京东广告\", requires_body=true"
+      "line 23: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.m\\.jd\\.com\\/client\\.action\\?functionId=(deliverLayer|getTabHomeInfo|myOrderInfo|orderTrackBusiness|personinfoBusiness|start|welcomeHome)/i then script(\"https://hub.kelee.one/js/JD/JD_remove_ads.js\") with tag=\"移除京东广告\", requires_body=true"
     ]
   },
   {
     "name": "京东外卖去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/JDWaimai_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/JDWaimai_remove_ads.lpx",
     "output": "surge-modules/JDWaimai_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "金山文档去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/WPS_Documents_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/WPS_Documents_remove_ads.lpx",
     "output": "surge-modules/WPS_Documents_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "金十数据去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Jin10Data_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Jin10Data_remove_ads.lpx",
     "output": "surge-modules/Jin10Data_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "看家王去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/ChatCam_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/ChatCam_remove_ads.lpx",
     "output": "surge-modules/ChatCam_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "可莉广告过滤器",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx",
+    "source": "https://hub.kelee.one/plugins/Remove_ads_by_keli.lpx",
     "output": "surge-modules/Remove_ads_by_keli.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "口袋壁纸去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/ShoujiDesk_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/ShoujiDesk_remove_ads.lpx",
     "output": "surge-modules/ShoujiDesk_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 19: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.tdz5\\.com\\/base\\/init\\?/i then script(\"https://kelee.one/Resource/JavaScript/ShoujiDesk/base_init.js\") with tag=\"移除首页广告配置\", requires_body=true"
+      "line 22: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.tdz5\\.com\\/base\\/init\\?/i then script(\"https://hub.kelee.one/js/ShoujiDesk/base_init.js\") with tag=\"移除首页广告配置\", requires_body=true"
     ]
   },
   {
     "name": "快递100去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/KuaiDi100_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/KuaiDi100_remove_ads.lpx",
     "output": "surge-modules/KuaiDi100_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "快对去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/KuaiDuiZuoYe_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/KuaiDuiZuoYe_remove_ads.lpx",
     "output": "surge-modules/KuaiDuiZuoYe_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "快捷搜索",
-    "source": "https://kelee.one/Tool/Loon/Lpx/QuickSearch.lpx",
+    "source": "https://hub.kelee.one/plugins/QuickSearch.lpx",
     "output": "surge-modules/QuickSearch.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "快看漫画去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/KuaiKanComic_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/KuaiKanComic_remove_ads.lpx",
     "output": "surge-modules/KuaiKanComic_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 51: Unconverted script line: response if ${url} ~= /^https:\\/\\/(cdn-)?api\\.kkmh\\.com\\/v\\d\\/ironman\\/comic\\/recommend/i then script(\"https://kelee.one/Resource/JavaScript/KuaiKanComic/KuaiKanComic_remove_ads.js\") with tag=\"修改广告参数\", requires_body=true",
-      "line 53: Unconverted script line: response if ${url} ~= /^https:\\/\\/(cdn-)?api\\.kkmh\\.com\\/v\\d\\/ironman\\/discovery_v\\d\\/tab_list_v\\d/i then script(\"https://kelee.one/Resource/JavaScript/KuaiKanComic/KuaiKanComic_remove_ads.js\") with tag=\"精简首页热门标签\", requires_body=true",
-      "line 55: Unconverted script line: response if ${url} ~= /^https:\\/\\/(cdn-)?social\\.kkmh\\.com\\/v\\d\\/graph\\/homepage\\/comicVideo\\/v\\d\\/configs/i then script(\"https://kelee.one/Resource/JavaScript/KuaiKanComic/KuaiKanComic_remove_ads.js\") with tag=\"精简社区标签\", requires_body=true",
-      "line 57: Unconverted script line: response if ${url} ~= /^https:\\/\\/(cdn-)?social\\.kkmh\\.com\\/v\\d\\/graph\\/unified_feed$/i then script(\"https://kelee.one/Resource/JavaScript/KuaiKanComic/KuaiKanComic_remove_ads.js\") with tag=\"精简社区信息流\", requires_body=true"
+      "line 68: Unconverted script line: response if ${url} ~= /^https:\\/\\/(cdn-)?api\\.kkmh\\.com\\/v\\d\\/ironman\\/comic\\/recommend/i then script(\"https://hub.kelee.one/js/KuaiKanComic/KuaiKanComic_remove_ads.js\") with tag=\"修改广告参数\", requires_body=true",
+      "line 71: Unconverted script line: response if ${url} ~= /^https:\\/\\/(cdn-)?api\\.kkmh\\.com\\/v\\d\\/ironman\\/discovery_v\\d\\/tab_list_v\\d/i then script(\"https://hub.kelee.one/js/KuaiKanComic/KuaiKanComic_remove_ads.js\") with tag=\"精简首页热门标签\", requires_body=true",
+      "line 74: Unconverted script line: response if ${url} ~= /^https:\\/\\/(cdn-)?social\\.kkmh\\.com\\/v\\d\\/graph\\/homepage\\/comicVideo\\/v\\d\\/configs/i then script(\"https://hub.kelee.one/js/KuaiKanComic/KuaiKanComic_remove_ads.js\") with tag=\"精简社区标签\", requires_body=true",
+      "line 77: Unconverted script line: response if ${url} ~= /^https:\\/\\/(cdn-)?social\\.kkmh\\.com\\/v\\d\\/graph\\/unified_feed$/i then script(\"https://hub.kelee.one/js/KuaiKanComic/KuaiKanComic_remove_ads.js\") with tag=\"精简社区信息流\", requires_body=true"
     ]
   },
   {
     "name": "快手去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/KuaiShou_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/KuaiShou_remove_ads.lpx",
     "output": "surge-modules/KuaiShou_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "快影去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/KwaiVideoeditor_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/KwaiVideoeditor_remove_ads.lpx",
     "output": "surge-modules/KwaiVideoeditor_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "夸克去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/QuarkBrowser_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/QuarkBrowser_remove_ads.lpx",
     "output": "surge-modules/QuarkBrowser_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "夸克扫描王去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/QuarkScanking_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/QuarkScanking_remove_ads.lpx",
     "output": "surge-modules/QuarkScanking_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "酷安去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/CoolApk_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/CoolApk_remove_ads.lpx",
     "output": "surge-modules/CoolApk_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "酷狗概念版去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/KuGouYouth_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/KuGouYouth_remove_ads.lpx",
     "output": "surge-modules/KuGouYouth_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "酷狗铃声去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/KGRing_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/KGRing_remove_ads.lpx",
     "output": "surge-modules/KGRing_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "酷狗音乐去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/KuGou_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/KuGou_remove_ads.lpx",
     "output": "surge-modules/KuGou_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "库街区去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/KuroBBS_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/KuroBBS_remove_ads.lpx",
     "output": "surge-modules/KuroBBS_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "酷我音乐去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Kuwo_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Kuwo_remove_ads.lpx",
     "output": "surge-modules/Kuwo_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "乐播投屏去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/TV_Assistant_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/TV_Assistant_remove_ads.lpx",
     "output": "surge-modules/TV_Assistant_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 21: Unconverted script line: response if ${url} ~= /^https:\\/\\/saas\\.hpplay\\.cn\\/api\\/lebo-desk\\/endpoint\\/app-resource\\/app_tab_red_dot\\?user-tag=1$/i then script(\"https://kelee.one/Resource/JavaScript/TV_Assistant/TV_Assistant_remove_ads.js\") with tag=\"移除底栏视频标签\", requires_body=true"
+      "line 27: Unconverted script line: response if ${url} ~= /^https:\\/\\/saas\\.hpplay\\.cn\\/api\\/lebo-desk\\/endpoint\\/app-resource\\/app_tab_red_dot\\?user-tag=1$/i then script(\"https://hub.kelee.one/js/TV_Assistant/TV_Assistant_remove_ads.js\") with tag=\"移除底栏视频标签\", requires_body=true"
     ]
   },
   {
     "name": "两步路户外助手去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/2bulu_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/2bulu_remove_ads.lpx",
     "output": "surge-modules/2bulu_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "联掌门户去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/LZMH_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/LZMH_remove_ads.lpx",
     "output": "surge-modules/LZMH_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "萝卜快跑去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/RoboTaxi_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/RoboTaxi_remove_ads.lpx",
     "output": "surge-modules/RoboTaxi_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "马蜂窝去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/MaFengWo_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/MaFengWo_remove_ads.lpx",
     "output": "surge-modules/MaFengWo_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "马克水印相机去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/marki_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/marki_remove_ads.lpx",
     "output": "surge-modules/marki_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "芒果TV去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/MangoTV_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/MangoTV_remove_ads.lpx",
     "output": "surge-modules/MangoTV_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "漫客栈去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/MKZ_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/MKZ_remove_ads.lpx",
     "output": "surge-modules/MKZ_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 23: Unconverted script line: response if ${url} ~= /^https:\\/\\/base\\.mkzcdn\\.com\\/app\\/config\\//i then script(\"https://kelee.one/Resource/JavaScript/MKZ/MKZ_remove_ads.js\") with tag=\"配置修改\", requires_body=true"
+      "line 27: Unconverted script line: response if ${url} ~= /^https:\\/\\/base\\.mkzcdn\\.com\\/app\\/config\\//i then script(\"https://hub.kelee.one/js/MKZ/MKZ_remove_ads.js\") with tag=\"配置修改\", requires_body=true"
     ]
   },
   {
     "name": "猫耳FM去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/CatEarFM_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/CatEarFM_remove_ads.lpx",
     "output": "surge-modules/CatEarFM_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "美丽修行去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Meizhixiuxing_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Meizhixiuxing_remove_ads.lpx",
     "output": "surge-modules/Meizhixiuxing_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "每日赛车去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/MeiRiSaiChe_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/MeiRiSaiChe_remove_ads.lpx",
     "output": "surge-modules/MeiRiSaiChe_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "美食杰去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/MeiShiJie_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/MeiShiJie_remove_ads.lpx",
     "output": "surge-modules/MeiShiJie_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "美图秀秀去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/MeiTu_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/MeiTu_remove_ads.lpx",
     "output": "surge-modules/MeiTu_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "美颜相机去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/MeituMYXJ_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/MeituMYXJ_remove_ads.lpx",
     "output": "surge-modules/MeituMYXJ_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 24: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.meiyan\\.com\\/operation\\/home\\.json\\?/i then script(\"https://kelee.one/Resource/JavaScript/MeituMYXJ/MeituMYXJ_remove_ads.js\") with tag=\"精简首页功能栏目并移除美颜推荐\", requires_body=true"
+      "line 28: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.meiyan\\.com\\/operation\\/home\\.json\\?/i then script(\"https://hub.kelee.one/js/MeituMYXJ/MeituMYXJ_remove_ads.js\") with tag=\"精简首页功能栏目并移除美颜推荐\", requires_body=true"
     ]
   },
   {
     "name": "美柚去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/MeetYou_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/MeetYou_remove_ads.lpx",
     "output": "surge-modules/MeetYou_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "萌娘百科去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/MoeGirlWiki_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/MoeGirlWiki_remove_ads.lpx",
     "output": "surge-modules/MoeGirlWiki_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "米游社去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/miHoYoBBS_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/miHoYoBBS_remove_ads.lpx",
     "output": "surge-modules/miHoYoBBS_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "墨迹天气去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/MojiWeather_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/MojiWeather_remove_ads.lpx",
     "output": "surge-modules/MojiWeather_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "脉脉去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/MaiMai_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/MaiMai_remove_ads.lpx",
     "output": "surge-modules/MaiMai_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 23: Unconverted script line: response if ${url} ~= /^https:\\/\\/(h3\\.)?open\\.taou\\.com\\/maimai\\/(feed|gossip)\\/v\\d\\/(focus_feed|gossip_detail_comment|feed_detail_comment?)\\?/i then script(\"https://kelee.one/Resource/JavaScript/MaiMai/MaiMai_remove_ads.js\") with tag=\"移除信息流和评论区大块广告\", requires_body=true"
+      "line 28: Unconverted script line: response if ${url} ~= /^https:\\/\\/(h3\\.)?open\\.taou\\.com\\/maimai\\/(feed|gossip)\\/v\\d\\/(focus_feed|gossip_detail_comment|feed_detail_comment?)\\?/i then script(\"https://hub.kelee.one/js/MaiMai/MaiMai_remove_ads.js\") with tag=\"移除信息流和评论区大块广告\", requires_body=true"
     ]
   },
   {
     "name": "摩天轮去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/FerrisWheel_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/FerrisWheel_remove_ads.lpx",
     "output": "surge-modules/FerrisWheel_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "摩托范去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/MotorFans_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/MotorFans_remove_ads.lpx",
     "output": "surge-modules/MotorFans_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 30: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.58moto\\.com\\/expands\\/config\\/appWholeConfig\\?key=app_whole_config$/i then script(\"https://kelee.one/Resource/JavaScript/MotorFans/MotorFans_remove_ads.js\") with tag=\"修改配置\", requires_body=true"
+      "line 38: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.58moto\\.com\\/expands\\/config\\/appWholeConfig\\?key=app_whole_config$/i then script(\"https://hub.kelee.one/js/MotorFans/MotorFans_remove_ads.js\") with tag=\"修改配置\", requires_body=true"
     ]
   },
   {
     "name": "南网在线去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/CSG_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/CSG_remove_ads.lpx",
     "output": "surge-modules/CSG_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "排班日历去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/AxWorkSchedule_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/AxWorkSchedule_remove_ads.lpx",
     "output": "surge-modules/AxWorkSchedule_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "胖乖生活去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/PangguaiLife_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/PangguaiLife_remove_ads.lpx",
     "output": "surge-modules/PangguaiLife_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "配音秀去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/DubbingShow_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/DubbingShow_remove_ads.lpx",
     "output": "surge-modules/DubbingShow_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 23: Unconverted script line: response if ${url} ~= /^https:\\/\\/iosapi\\.peiyinxiu\\.com\\/Api\\/Film\\/GetConfigValue/i then script(\"https://kelee.one/Resource/JavaScript/DubbingShow/DubbingShow_remove_ads.js\") with tag=\"移除首页底部弹窗\", requires_body=true"
+      "line 28: Unconverted script line: response if ${url} ~= /^https:\\/\\/iosapi\\.peiyinxiu\\.com\\/Api\\/Film\\/GetConfigValue/i then script(\"https://hub.kelee.one/js/DubbingShow/DubbingShow_remove_ads.js\") with tag=\"移除首页底部弹窗\", requires_body=true"
     ]
   },
   {
     "name": "拼多多去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/PinDuoDuo_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/PinDuoDuo_remove_ads.lpx",
     "output": "surge-modules/PinDuoDuo_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 72: Unconverted script line: response if ${url} ~= /^https:\\/\\/m\\.pinduoduo\\.net\\/mdkd\\/package\\?from_app_scan/i then script(\"https://kelee.one/Resource/JavaScript/PinDuoDuo/PinDuoDuo_remove_ads.js\") with tag=\"移除扫码取件页面商品推荐及弹窗\", requires_body=true"
+      "line 83: Unconverted script line: response if ${url} ~= /^https:\\/\\/m\\.pinduoduo\\.net\\/mdkd\\/package\\?from_app_scan/i then script(\"https://hub.kelee.one/js/PinDuoDuo/PinDuoDuo_remove_ads.js\") with tag=\"移除扫码取件页面商品推荐及弹窗\", requires_body=true"
     ]
   },
   {
     "name": "皮皮虾去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/PiPiXia_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/PiPiXia_remove_ads.lpx",
     "output": "surge-modules/PiPiXia_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "朴朴超市去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/PuPuMall_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/PuPuMall_remove_ads.lpx",
     "output": "surge-modules/PuPuMall_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 18: Unconverted script line: response if ${url} ~= /^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/marketing\\/banner\\/v7/i then script(\"https://kelee.one/Resource/JavaScript/PuPuMall/PuPuMall_remove_ads.js\") with tag=\"移除朴朴超市广告\", requires_body=true",
-      "line 19: Unconverted script line: response if ${url} ~= /^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/marketing\\/banner\\/search_component_banner/i then script(\"https://kelee.one/Resource/JavaScript/PuPuMall/PuPuMall_remove_ads.js\") with tag=\"移除朴朴超市广告\", requires_body=true",
-      "line 20: Unconverted script line: response if ${url} ~= /^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/search\\/hot_keywords\\/v3/i then script(\"https://kelee.one/Resource/JavaScript/PuPuMall/PuPuMall_remove_ads.js\") with tag=\"移除朴朴超市广告\", requires_body=true",
-      "line 21: Unconverted script line: response if ${url} ~= /^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/app_resource\\/resource_preload\\/list_h5_resource/i then script(\"https://kelee.one/Resource/JavaScript/PuPuMall/PuPuMall_remove_ads.js\") with tag=\"移除朴朴超市广告\", requires_body=true",
-      "line 22: Unconverted script line: response if ${url} ~= /^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/recommendation\\/interests\\/products/i then script(\"https://kelee.one/Resource/JavaScript/PuPuMall/PuPuMall_remove_ads.js\") with tag=\"移除朴朴超市广告\", requires_body=true",
-      "line 23: Unconverted script line: response if ${url} ~= /^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/marketing\\/advertisement\\/v1/i then script(\"https://kelee.one/Resource/JavaScript/PuPuMall/PuPuMall_remove_ads.js\") with tag=\"移除朴朴超市广告\", requires_body=true"
+      "line 20: Unconverted script line: response if ${url} ~= /^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/marketing\\/banner\\/v7/i then script(\"https://hub.kelee.one/js/PuPuMall/PuPuMall_remove_ads.js\") with tag=\"移除朴朴超市广告\", requires_body=true",
+      "line 21: Unconverted script line: response if ${url} ~= /^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/marketing\\/banner\\/search_component_banner/i then script(\"https://hub.kelee.one/js/PuPuMall/PuPuMall_remove_ads.js\") with tag=\"移除朴朴超市广告\", requires_body=true",
+      "line 22: Unconverted script line: response if ${url} ~= /^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/search\\/hot_keywords\\/v3/i then script(\"https://hub.kelee.one/js/PuPuMall/PuPuMall_remove_ads.js\") with tag=\"移除朴朴超市广告\", requires_body=true",
+      "line 23: Unconverted script line: response if ${url} ~= /^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/app_resource\\/resource_preload\\/list_h5_resource/i then script(\"https://hub.kelee.one/js/PuPuMall/PuPuMall_remove_ads.js\") with tag=\"移除朴朴超市广告\", requires_body=true",
+      "line 24: Unconverted script line: response if ${url} ~= /^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/recommendation\\/interests\\/products/i then script(\"https://hub.kelee.one/js/PuPuMall/PuPuMall_remove_ads.js\") with tag=\"移除朴朴超市广告\", requires_body=true",
+      "line 25: Unconverted script line: response if ${url} ~= /^https:\\/\\/j1\\.pupuapi\\.com\\/client\\/marketing\\/advertisement\\/v1/i then script(\"https://hub.kelee.one/js/PuPuMall/PuPuMall_remove_ads.js\") with tag=\"移除朴朴超市广告\", requires_body=true"
     ]
   },
   {
     "name": "前程无忧去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/51Job_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/51Job_remove_ads.lpx",
     "output": "surge-modules/51Job_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "汽车之家去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/AutoHome_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/AutoHome_remove_ads.lpx",
     "output": "surge-modules/AutoHome_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 53: Unconverted script line: response if ${url} ~= /^https:\\/\\/news\\.app\\.autohome\\.com\\.cn\\/news_v\\d+(?:\\.\\d+){2}\\/news\\/homenavigation/i then script(\"https://kelee.one/Resource/JavaScript/AutoHome/AutoHome_remove_ads.js\") with tag=\"精简我的页面\", requires_body=true",
-      "line 55: Unconverted script line: response if ${url} ~= /^https:\\/\\/(a\\.athm\\.cn\\/)?mobile\\.app\\.autohome\\.com\\.cn\\/platform\\/carserver\\/((usercenter\\/getservicecards)|(carcard\\/allcard)|(carcard\\/mycardv\\d+)|(carcard\\/cards))/i then script(\"https://kelee.one/Resource/JavaScript/AutoHome/AutoHome_remove_ads.js\") with tag=\"精简我的页面\", requires_body=true",
-      "line 57: Unconverted script line: response if ${url} ~= /^https:\\/\\/(a\\.athm\\.cn\\/)?club\\.app\\.autohome\\.com\\.cn\\/club_v\\d+(?:\\.\\d+){2}\\/club\\/index\\/businessv\\d+/i then script(\"https://kelee.one/Resource/JavaScript/AutoHome/AutoHome_remove_ads.js\") with tag=\"社区广场去广告\", requires_body=true",
-      "line 59: Unconverted script line: response if ${url} ~= /^https:\\/\\/(a\\.athm\\.cn\\/)?cars\\.app\\.autohome\\.com\\.cn\\/carstreaming\\/selectcarportal\\/reclist/i then script(\"https://kelee.one/Resource/JavaScript/AutoHome/AutoHome_remove_ads.js\") with tag=\"移除直播浮窗\", requires_body=true",
-      "line 61: Unconverted script line: response if ${url} ~= /^https:\\/\\/(a\\.athm\\.cn\\/)?cars\\.app\\.autohome\\.com\\.cn\\/carstreaming\\/selectcarportal\\/seriestopwithtagscard/i then script(\"https://kelee.one/Resource/JavaScript/AutoHome/AutoHome_remove_ads.js\") with tag=\"移除报价页面直播内容\", requires_body=true",
-      "line 63: Unconverted script line: response if ${url} ~= /^https:\\/\\/(a\\.athm\\.cn\\/)?apiautoappusc\\.che168\\.com\\/apic\\/v\\d+\\/gethomepagefeed/i then script(\"https://kelee.one/Resource/JavaScript/AutoHome/AutoHome_remove_ads.js\") with tag=\"移除二手车竖版轮播图\", requires_body=true"
+      "line 73: Unconverted script line: response if ${url} ~= /^https:\\/\\/news\\.app\\.autohome\\.com\\.cn\\/news_v\\d+(?:\\.\\d+){2}\\/news\\/homenavigation/i then script(\"https://hub.kelee.one/js/AutoHome/AutoHome_remove_ads.js\") with tag=\"精简我的页面\", requires_body=true",
+      "line 76: Unconverted script line: response if ${url} ~= /^https:\\/\\/(a\\.athm\\.cn\\/)?mobile\\.app\\.autohome\\.com\\.cn\\/platform\\/carserver\\/((usercenter\\/getservicecards)|(carcard\\/allcard)|(carcard\\/mycardv\\d+)|(carcard\\/cards))/i then script(\"https://hub.kelee.one/js/AutoHome/AutoHome_remove_ads.js\") with tag=\"精简我的页面\", requires_body=true",
+      "line 79: Unconverted script line: response if ${url} ~= /^https:\\/\\/(a\\.athm\\.cn\\/)?club\\.app\\.autohome\\.com\\.cn\\/club_v\\d+(?:\\.\\d+){2}\\/club\\/index\\/businessv\\d+/i then script(\"https://hub.kelee.one/js/AutoHome/AutoHome_remove_ads.js\") with tag=\"社区广场去广告\", requires_body=true",
+      "line 82: Unconverted script line: response if ${url} ~= /^https:\\/\\/(a\\.athm\\.cn\\/)?cars\\.app\\.autohome\\.com\\.cn\\/carstreaming\\/selectcarportal\\/reclist/i then script(\"https://hub.kelee.one/js/AutoHome/AutoHome_remove_ads.js\") with tag=\"移除直播浮窗\", requires_body=true",
+      "line 85: Unconverted script line: response if ${url} ~= /^https:\\/\\/(a\\.athm\\.cn\\/)?cars\\.app\\.autohome\\.com\\.cn\\/carstreaming\\/selectcarportal\\/seriestopwithtagscard/i then script(\"https://hub.kelee.one/js/AutoHome/AutoHome_remove_ads.js\") with tag=\"移除报价页面直播内容\", requires_body=true",
+      "line 88: Unconverted script line: response if ${url} ~= /^https:\\/\\/(a\\.athm\\.cn\\/)?apiautoappusc\\.che168\\.com\\/apic\\/v\\d+\\/gethomepagefeed/i then script(\"https://hub.kelee.one/js/AutoHome/AutoHome_remove_ads.js\") with tag=\"移除二手车竖版轮播图\", requires_body=true"
     ]
   },
   {
     "name": "起点读书去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/QiDian_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/QiDian_remove_ads.lpx",
     "output": "surge-modules/QiDian_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "七猫小说去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/SevenCat_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/SevenCat_remove_ads.lpx",
     "output": "surge-modules/SevenCat_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "亲宝宝去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Qbb_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Qbb_remove_ads.lpx",
     "output": "surge-modules/Qbb_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 33: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.qbb6\\.com\\/commons\\/self\\/button\\/group\\/get\\/v\\d\\?/i then script(\"https://kelee.one/Resource/JavaScript/Qbb/my.js\") with tag=\"精简我的页面\", requires_body=true",
-      "line 35: Unconverted script line: response if ${url} ~= /^https:\\/\\/apipt\\.qbb6\\.com\\/parenting\\/pt\\/homepage\\/get\\/v\\d\\?/i then script(\"https://kelee.one/Resource/JavaScript/Qbb/homepage.js\") with tag=\"精简育儿页面\", requires_body=true"
+      "line 41: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.qbb6\\.com\\/commons\\/self\\/button\\/group\\/get\\/v\\d\\?/i then script(\"https://hub.kelee.one/js/Qbb/my.js\") with tag=\"精简我的页面\", requires_body=true",
+      "line 44: Unconverted script line: response if ${url} ~= /^https:\\/\\/apipt\\.qbb6\\.com\\/parenting\\/pt\\/homepage\\/get\\/v\\d\\?/i then script(\"https://hub.kelee.one/js/Qbb/homepage.js\") with tag=\"精简育儿页面\", requires_body=true"
     ]
   },
   {
     "name": "蜻蜓FM去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/QtingFM_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/QtingFM_remove_ads.lpx",
     "output": "surge-modules/QtingFM_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "汽水音乐去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/SodaMusic_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/SodaMusic_remove_ads.lpx",
     "output": "surge-modules/SodaMusic_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 48: Unconverted script line: response if ${url} ~= /^https:\\/\\/(beta-luna\\.douyin|api5-lq\\.qishui)\\.com\\/luna\\/me\\/recently-played-media\\?/i then script(\"https://kelee.one/Resource/JavaScript/SodaMusic/SodaMusic_remove_ads.js\") with tag=\"移除播放页面视频流\", requires_body=true"
+      "line 66: Unconverted script line: response if ${url} ~= /^https:\\/\\/(beta-luna\\.douyin|api5-lq\\.qishui)\\.com\\/luna\\/me\\/recently-played-media\\?/i then script(\"https://hub.kelee.one/js/SodaMusic/SodaMusic_remove_ads.js\") with tag=\"移除播放页面视频流\", requires_body=true"
     ]
   },
   {
     "name": "启信宝去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/QiXinBao_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/QiXinBao_remove_ads.lpx",
     "output": "surge-modules/QiXinBao_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "全民K歌去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/QQKSong_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/QQKSong_remove_ads.lpx",
     "output": "surge-modules/QQKSong_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "瑞幸咖啡去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/LuckinCoffee_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/LuckinCoffee_remove_ads.lpx",
     "output": "surge-modules/LuckinCoffee_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "闪动校园去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/ShandongSchool_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/ShandongSchool_remove_ads.lpx",
     "output": "surge-modules/ShandongSchool_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "省钱快报去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/YueDanBa_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/YueDanBa_remove_ads.lpx",
     "output": "surge-modules/YueDanBa_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "什么值得买去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/smzdm_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/smzdm_remove_ads.lpx",
     "output": "surge-modules/smzdm_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "收银通商户端去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/ShouYinTongMerchant_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/ShouYinTongMerchant_remove_ads.lpx",
     "output": "surge-modules/ShouYinTongMerchant_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "顺丰速运去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/SF-Express_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/SF-Express_remove_ads.lpx",
     "output": "surge-modules/SF-Express_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "书旗小说去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/ShuQiCenterReader_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/ShuQiCenterReader_remove_ads.lpx",
     "output": "surge-modules/ShuQiCenterReader_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 24: Unconverted script line: response if ${url} ~= /^https:\\/\\/ocean\\.shuqireader\\.com\\/sqios\\/render\\/render\\/page\\/bookstore$/i then script(\"https://kelee.one/Resource/JavaScript/ShuQiCenterReader/ShuQiCenterReader_remove_ads.js\") with tag=\"移除书城横幅和阅读广告\", requires_body=true"
+      "line 29: Unconverted script line: response if ${url} ~= /^https:\\/\\/ocean\\.shuqireader\\.com\\/sqios\\/render\\/render\\/page\\/bookstore$/i then script(\"https://hub.kelee.one/js/ShuQiCenterReader/ShuQiCenterReader_remove_ads.js\") with tag=\"移除书城横幅和阅读广告\", requires_body=true"
     ]
   },
   {
     "name": "数字心动去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/DigitalHeartbeat_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/DigitalHeartbeat_remove_ads.lpx",
     "output": "surge-modules/DigitalHeartbeat_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "随手记去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/KingdeeMyMoney_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/KingdeeMyMoney_remove_ads.lpx",
     "output": "surge-modules/KingdeeMyMoney_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "淘宝去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Taobao_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Taobao_remove_ads.lpx",
     "output": "surge-modules/Taobao_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 35: Unconverted script line: response if ${url} ~= /^https:\\/\\/guide-acs\\.m\\.taobao\\.com\\/gw\\/mtop\\.taobao\\.(cloudvideo\\.video\\.query|wireless\\.home\\.splash\\.awesome\\.get)/i then script(\"https://kelee.one/Resource/JavaScript/Taobao/Taobao_remove_ads.js\") with tag=\"移除淘宝开屏广告\", requires_body=true",
-      "line 37: Unconverted script line: response if ${url} ~= /^https:\\/\\/poplayer\\.template\\.alibaba\\.com\\/\\w+\\.json/i then script(\"https://kelee.one/Resource/JavaScript/Taobao/Taobao_remove_ads.js\") with tag=\"移除淘宝开屏广告\", requires_body=true"
+      "line 36: Unconverted script line: response if ${url} ~= /^https:\\/\\/guide-acs\\.m\\.taobao\\.com\\/gw\\/mtop\\.taobao\\.(cloudvideo\\.video\\.query|wireless\\.home\\.splash\\.awesome\\.get)/i then script(\"https://hub.kelee.one/js/Taobao/Taobao_remove_ads.js\") with tag=\"移除淘宝开屏广告\", requires_body=true",
+      "line 38: Unconverted script line: response if ${url} ~= /^https:\\/\\/poplayer\\.template\\.alibaba\\.com\\/\\w+\\.json/i then script(\"https://hub.kelee.one/js/Taobao/Taobao_remove_ads.js\") with tag=\"移除淘宝开屏广告\", requires_body=true"
     ]
   },
   {
     "name": "淘票票去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Taopiaopiao_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Taopiaopiao_remove_ads.lpx",
     "output": "surge-modules/Taopiaopiao_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "他趣去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Taqu_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Taqu_remove_ads.lpx",
     "output": "surge-modules/Taqu_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "腾讯视频去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Tencent_Video_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Tencent_Video_remove_ads.lpx",
     "output": "surge-modules/Tencent_Video_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 35: Unconverted script line: request if ${url} ~= /^https?:\\/\\/vv\\.video\\.qq\\.com\\/getvinfo/i then script(\"https://kelee.one/Resource/JavaScript/CommonScript/replace-body.js\", \"&sppreviewtype=\\\\d(.*)&spsrt=\\\\d->&sppreviewtype=0$1&spsrt=0\") with tag=\"移除广告\", requires_body=true"
+      "line 35: Unconverted script line: request if ${url} ~= /^https?:\\/\\/vv\\.video\\.qq\\.com\\/getvinfo/i then script(\"https://hub.kelee.one/js/CommonScript/replace-body.js\", \"&sppreviewtype=\\\\d(.*)&spsrt=\\\\d->&sppreviewtype=0$1&spsrt=0\") with tag=\"移除广告\", requires_body=true"
     ]
   },
   {
     "name": "腾讯文档去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/TXDocs_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/TXDocs_remove_ads.lpx",
     "output": "surge-modules/TXDocs_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "天猫校园去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/TmallCampus_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/TmallCampus_remove_ads.lpx",
     "output": "surge-modules/TmallCampus_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "天气通去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/TianQiTong_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/TianQiTong_remove_ads.lpx",
     "output": "surge-modules/TianQiTong_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "天气预报去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/iReaderCityWeather_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/iReaderCityWeather_remove_ads.lpx",
     "output": "surge-modules/iReaderCityWeather_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "天天跳绳去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/CrazyRope_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/CrazyRope_remove_ads.lpx",
     "output": "surge-modules/CrazyRope_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "图怪兽去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/TuGuaiShou_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/TuGuaiShou_remove_ads.lpx",
     "output": "surge-modules/TuGuaiShou_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "推栏去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Daily_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Daily_remove_ads.lpx",
     "output": "surge-modules/Daily_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "挖财记账去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/WaCaiJiZhang_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/WaCaiJiZhang_remove_ads.lpx",
     "output": "surge-modules/WaCaiJiZhang_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "挖财记账去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Wacai_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Wacai_remove_ads.lpx",
     "output": "surge-modules/Wacai_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "网易大神去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/NetEaseGodlike_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/NetEaseGodlike_remove_ads.lpx",
     "output": "surge-modules/NetEaseGodlike_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 26: Unconverted script line: response if ${url} ~= /^https:\\/\\/app-conf\\.ds\\.163\\.com\\/v1\\/app\\/base\\/conf\\/static\\/start-config\\?os=ios/i then script(\"https://kelee.one/Resource/JavaScript/NetEaseGodlike/NetEaseGodlike_remove_ads.js\") with tag=\"网易大神去广告\", timeout=10, requires_body=true"
+      "line 45: Unconverted script line: response if ${url} ~= /^https:\\/\\/app-conf\\.ds\\.163\\.com\\/v1\\/app\\/base\\/conf\\/static\\/start-config\\?os=ios/i then script(\"https://hub.kelee.one/js/NetEaseGodlike/NetEaseGodlike_remove_ads.js\") with tag=\"网易大神去广告\", timeout=10, requires_body=true"
     ]
   },
   {
     "name": "网易新闻去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/NeteaseNews_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/NeteaseNews_remove_ads.lpx",
     "output": "surge-modules/NeteaseNews_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 27: Unconverted script line: response if ${url} ~= /^https:\\/\\/nex\\.163\\.com\\/q/i then script(\"https://kelee.one/Resource/JavaScript/NeteaseNews/NeteaseNews_remove_ads.js\") with tag=\"移除网易新闻广告\", requires_body=true",
-      "line 29: Unconverted script line: response if ${url} ~= /^https:\\/\\/gw\\.m\\.163\\.com\\/nc\\/api\\/v1\\/feed\\/dynamic\\/headline-list\\?/i then script(\"https://kelee.one/Resource/JavaScript/NeteaseNews/NeteaseNews_remove_ads.js\") with tag=\"移除网易新闻广告\", requires_body=true",
-      "line 31: Unconverted script line: response if ${url} ~= /^https:\\/\\/gw\\.m\\.163\\.com\\/nc\\/api\\/v1\\/search\\/hot-word/i then script(\"https://kelee.one/Resource/JavaScript/NeteaseNews/NeteaseNews_remove_ads.js\") with tag=\"移除网易新闻广告\", requires_body=true"
+      "line 28: Unconverted script line: response if ${url} ~= /^https:\\/\\/nex\\.163\\.com\\/q/i then script(\"https://hub.kelee.one/js/NeteaseNews/NeteaseNews_remove_ads.js\") with tag=\"移除网易新闻广告\", requires_body=true",
+      "line 30: Unconverted script line: response if ${url} ~= /^https:\\/\\/gw\\.m\\.163\\.com\\/nc\\/api\\/v1\\/feed\\/dynamic\\/headline-list\\?/i then script(\"https://hub.kelee.one/js/NeteaseNews/NeteaseNews_remove_ads.js\") with tag=\"移除网易新闻广告\", requires_body=true",
+      "line 32: Unconverted script line: response if ${url} ~= /^https:\\/\\/gw\\.m\\.163\\.com\\/nc\\/api\\/v1\\/search\\/hot-word/i then script(\"https://hub.kelee.one/js/NeteaseNews/NeteaseNews_remove_ads.js\") with tag=\"移除网易新闻广告\", requires_body=true"
     ]
   },
   {
     "name": "网易有道词典去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/YoudaoDict_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/YoudaoDict_remove_ads.lpx",
     "output": "surge-modules/YoudaoDict_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "网易邮箱大师去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/MailMaster_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/MailMaster_remove_ads.lpx",
     "output": "surge-modules/MailMaster_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "网易云音乐去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/NeteaseCloudMusic_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/NeteaseCloudMusic_remove_ads.lpx",
     "output": "surge-modules/NeteaseCloudMusic_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 49: Unconverted script line: response if ${url} ~= /^https?:\\/\\/interface\\d?\\.music\\.163\\.com\\/eapi\\/(?:batch|v2\\/resource\\/comment\\/floor\\/get)/i then script(\"https://kelee.one/Resource/JavaScript/NeteaseCloudMusic/NeteaseCloudMusic_remove_ads.js\") with tag=\"评论区、热推、有话想说、分享一下、歌曲下的祝福等小提示\", timeout=20, requires_body=true, binary_body_mode=true",
-      "line 50: Unconverted script line: response if ${url} ~= /^https?:\\/\\/interface\\d?\\.music\\.163\\.com\\/eapi\\/(?:homepage\\/block\\/page|link\\/page\\/rcmd\\/(?:block\\/resource\\/multi\\/refresh|resource\\/show))/i then script(\"https://kelee.one/Resource/JavaScript/NeteaseCloudMusic/NeteaseCloudMusic_remove_ads.js\", {${PRGG}, ${PRRK}, ${PRDRD}, ${PRSCVPT}, ${PRST}, ${PRRR}, ${HMPR}, ${PRMST}, ${PRCN}}) with tag=\"推荐、home、主页\", timeout=20, requires_body=true, binary_body_mode=true",
-      "line 51: Unconverted script line: response if ${url} ~= /^https?:\\/\\/interface\\d?\\.music\\.163\\.com\\/eapi\\/link\\/home\\/framework\\/tab/i then script(\"https://kelee.one/Resource/JavaScript/NeteaseCloudMusic/NeteaseCloudMusic_remove_ads.js\", {${MY}, ${DT}, ${FX}}) with tag=\"底部选项卡\", timeout=20, requires_body=true, binary_body_mode=true",
-      "line 52: Unconverted script line: response if ${url} ~= /^https?:\\/\\/interface\\d?\\.music\\.163\\.com\\/eapi\\/link\\/page\\/discovery\\/resource\\/show/i then script(\"https://kelee.one/Resource/JavaScript/NeteaseCloudMusic/NeteaseCloudMusic_remove_ads.js\") with tag=\"发现页\", timeout=20, requires_body=true, binary_body_mode=true",
-      "line 53: Unconverted script line: response if ${url} ~= /^https?:\\/\\/interface\\d?\\.music\\.163\\.com\\/eapi\\/link\\/position\\/show\\/resource/i then script(\"https://kelee.one/Resource/JavaScript/NeteaseCloudMusic/NeteaseCloudMusic_remove_ads.js\") with tag=\"我的页面\", timeout=20, requires_body=true, binary_body_mode=true",
-      "line 54: Unconverted script line: response if ${url} ~= /^https?:\\/\\/interface\\d?\\.music\\.163\\.com\\/eapi\\/user\\/follow\\/users\\/mixed\\/get/i then script(\"https://kelee.one/Resource/JavaScript/NeteaseCloudMusic/NeteaseCloudMusic_remove_ads.js\") with tag=\"显示未关注你的人\", timeout=20, requires_body=true, binary_body_mode=true"
+      "line 54: Unconverted script line: response if ${url} ~= /^https?:\\/\\/interface\\d?\\.music\\.163\\.com\\/eapi\\/(?:batch|v2\\/resource\\/comment\\/floor\\/get)/i then script(\"https://hub.kelee.one/js/NeteaseCloudMusic/NeteaseCloudMusic_remove_ads.js\") with tag=\"评论区、热推、有话想说、分享一下、歌曲下的祝福等小提示\", timeout=20, requires_body=true, binary_body_mode=true",
+      "line 55: Unconverted script line: response if ${url} ~= /^https?:\\/\\/interface\\d?\\.music\\.163\\.com\\/eapi\\/(?:homepage\\/block\\/page|link\\/page\\/rcmd\\/(?:block\\/resource\\/multi\\/refresh|resource\\/show))/i then script(\"https://hub.kelee.one/js/NeteaseCloudMusic/NeteaseCloudMusic_remove_ads.js\", {${PRGG}, ${PRRK}, ${PRDRD}, ${PRSCVPT}, ${PRST}, ${PRRR}, ${HMPR}, ${PRMST}, ${PRCN}}) with tag=\"推荐、home、主页\", timeout=20, requires_body=true, binary_body_mode=true",
+      "line 56: Unconverted script line: response if ${url} ~= /^https?:\\/\\/interface\\d?\\.music\\.163\\.com\\/eapi\\/link\\/home\\/framework\\/tab/i then script(\"https://hub.kelee.one/js/NeteaseCloudMusic/NeteaseCloudMusic_remove_ads.js\", {${MY}, ${DT}, ${FX}}) with tag=\"底部选项卡\", timeout=20, requires_body=true, binary_body_mode=true",
+      "line 57: Unconverted script line: response if ${url} ~= /^https?:\\/\\/interface\\d?\\.music\\.163\\.com\\/eapi\\/link\\/page\\/discovery\\/resource\\/show/i then script(\"https://hub.kelee.one/js/NeteaseCloudMusic/NeteaseCloudMusic_remove_ads.js\") with tag=\"发现页\", timeout=20, requires_body=true, binary_body_mode=true",
+      "line 59: Unconverted script line: response if ${url} ~= /^https?:\\/\\/interface\\d?\\.music\\.163\\.com\\/eapi\\/link\\/position\\/show\\/resource/i then script(\"https://hub.kelee.one/js/NeteaseCloudMusic/NeteaseCloudMusic_remove_ads.js\") with tag=\"我的页面\", timeout=20, requires_body=true, binary_body_mode=true",
+      "line 60: Unconverted script line: response if ${url} ~= /^https?:\\/\\/interface\\d?\\.music\\.163\\.com\\/eapi\\/user\\/follow\\/users\\/mixed\\/get/i then script(\"https://hub.kelee.one/js/NeteaseCloudMusic/NeteaseCloudMusic_remove_ads.js\") with tag=\"显示未关注你的人\", timeout=20, requires_body=true, binary_body_mode=true"
     ]
   },
   {
     "name": "完美世界电竞去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/PerfectWorldEsport_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/PerfectWorldEsport_remove_ads.lpx",
     "output": "surge-modules/PerfectWorldEsport_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "微博轻享版去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Weibo_intl_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Weibo_intl_remove_ads.lpx",
     "output": "surge-modules/Weibo_intl_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "微博去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Weibo_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Weibo_remove_ads.lpx",
     "output": "surge-modules/Weibo_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 45: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/(?:checkin\\/show|client\\/publisher_list|push\\/active)/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除首页推广\", requires_body=true",
-      "line 47: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/groups\\/allgroups\\/v2\\?/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除首页顶部标签\", requires_body=true",
-      "line 49: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/(?:cardlist|page)/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除信息流广告\", requires_body=true",
-      "line 51: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/comments\\/build_comments\\?/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除评论区广告\", requires_body=true",
-      "line 53: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/(?:container\\/asyn|flowlist|flowpage)/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除个人微博详情页广告\", requires_body=true",
-      "line 55: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/friendships\\/(?:create|destroy)/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除关注、取消关注弹窗\", requires_body=true",
-      "line 57: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/profile\\/(?:container_timeline|dealatt|me|statuses\\/tab|userinfo)/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除个人主页广告\", requires_body=true",
-      "line 59: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/shproxy\\/chaohua\\/discovery\\/searchactive\\?/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除超话搜索页广告\", requires_body=true",
-      "line 61: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/statuses\\/(?:comments_expand_child|container_detail_comment)/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除评论区广告\", requires_body=true",
-      "line 63: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/statuses\\/(?:container_detail\\?|container_timeline(?:_hot|_topic|_topicpage|_unread)?|repost_timeline|unread_hot_timeline)/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除信息流广告\", requires_body=true",
-      "line 65: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/statuses\\/(?:extend|show)\\?/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除微博详情页广告\", requires_body=true",
-      "line 67: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/video\\/(?:full_screen_stream|tiny_stream_mid_detail|tiny_stream_video_list)\\?/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除视频流广告\", requires_body=true",
-      "line 69: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/!\\/huati\\/discovery_home_bottom_channels\\?/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除超话顶部标签\", requires_body=true",
-      "line 71: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/direct_messages\\/user_list\\?/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除消息页列表广告\", requires_body=true",
-      "line 73: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/messageflow\\/notice\\?/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除消息页提醒\", requires_body=true",
-      "line 75: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/search\\/(?:container_timeline|finder)\\?/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除热门微博信息流广告\", requires_body=true",
-      "line 77: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/searchall\\?/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除发现页搜索结果广告\", requires_body=true",
-      "line 79: Unconverted script line: response if ${url} ~= /^https:\\/\\/bootpreload\\.uve\\.weibo\\.com\\/v[12]\\/ad\\/preload/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除开屏广告 preload\", requires_body=true",
-      "line 81: Unconverted script line: response if ${url} ~= /^https:\\/\\/sdkapp\\.uve\\.weibo\\.com\\/interface\\/sdk\\/sdkad\\.php/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除开屏广告 sdkad\", requires_body=true",
-      "line 83: Unconverted script line: response if ${url} ~= /^https:\\/\\/wbapp\\.uve\\.weibo\\.com\\/(?:preload\\/get_ad|wbapplua\\/wbpullad\\.lua)/i then script(\"https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js\") with tag=\"移除开屏广告 wbapplua\", requires_body=true"
+      "line 54: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/(?:checkin\\/show|client\\/publisher_list|push\\/active)/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除首页推广\", requires_body=true",
+      "line 56: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/groups\\/allgroups\\/v2\\?/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除首页顶部标签\", requires_body=true",
+      "line 58: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/(?:cardlist|page)/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除信息流广告\", requires_body=true",
+      "line 60: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/comments\\/build_comments\\?/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除评论区广告\", requires_body=true",
+      "line 62: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/(?:container\\/asyn|flowlist|flowpage)/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除个人微博详情页广告\", requires_body=true",
+      "line 64: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/friendships\\/(?:create|destroy)/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除关注、取消关注弹窗\", requires_body=true",
+      "line 66: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/profile\\/(?:container_timeline|dealatt|me|statuses\\/tab|userinfo)/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除个人主页广告\", requires_body=true",
+      "line 68: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/shproxy\\/chaohua\\/discovery\\/searchactive\\?/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除超话搜索页广告\", requires_body=true",
+      "line 70: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/statuses\\/(?:comments_expand_child|container_detail_comment)/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除评论区广告\", requires_body=true",
+      "line 72: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/statuses\\/(?:container_detail\\?|container_timeline(?:_hot|_topic|_topicpage|_unread)?|repost_timeline|unread_hot_timeline)/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除信息流广告\", requires_body=true",
+      "line 74: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/statuses\\/(?:extend|show)\\?/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除微博详情页广告\", requires_body=true",
+      "line 76: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/video\\/(?:full_screen_stream|tiny_stream_mid_detail|tiny_stream_video_list)\\?/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除视频流广告\", requires_body=true",
+      "line 78: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/!\\/huati\\/discovery_home_bottom_channels\\?/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除超话顶部标签\", requires_body=true",
+      "line 80: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/direct_messages\\/user_list\\?/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除消息页列表广告\", requires_body=true",
+      "line 82: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/messageflow\\/notice\\?/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除消息页提醒\", requires_body=true",
+      "line 84: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/search\\/(?:container_timeline|finder)\\?/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除热门微博信息流广告\", requires_body=true",
+      "line 86: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.weibo\\.cn\\/2\\/searchall\\?/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除发现页搜索结果广告\", requires_body=true",
+      "line 88: Unconverted script line: response if ${url} ~= /^https:\\/\\/bootpreload\\.uve\\.weibo\\.com\\/v[12]\\/ad\\/preload/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除开屏广告 preload\", requires_body=true",
+      "line 90: Unconverted script line: response if ${url} ~= /^https:\\/\\/sdkapp\\.uve\\.weibo\\.com\\/interface\\/sdk\\/sdkad\\.php/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除开屏广告 sdkad\", requires_body=true",
+      "line 92: Unconverted script line: response if ${url} ~= /^https:\\/\\/wbapp\\.uve\\.weibo\\.com\\/(?:preload\\/get_ad|wbapplua\\/wbpullad\\.lua)/i then script(\"https://hub.kelee.one/js/Weibo/Weibo_remove_ads.js\") with tag=\"移除开屏广告 wbapplua\", requires_body=true"
     ]
   },
   {
     "name": "微店去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Weidian_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Weidian_remove_ads.lpx",
     "output": "surge-modules/Weidian_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 39: Unconverted script line: response if ${url} ~= /^https:\\/\\/thor\\.weidian\\.com\\/appconf\\/getAppConfig\\//i then script(\"https://kelee.one/Resource/JavaScript/Weidian/getAppConfig.js\") with tag=\"配置修改\", requires_body=true, binary_body_mode=true",
-      "line 41: Unconverted script line: response if ${url} ~= /^https:\\/\\/thor\\.weidian\\.com\\/wgs\\/wallet\\.query\\.order\\.entrance\\//i then script(\"https://kelee.one/Resource/JavaScript/Weidian/wallet.js\") with tag=\"精简钱包区\", requires_body=true, binary_body_mode=true"
+      "line 52: Unconverted script line: response if ${url} ~= /^https:\\/\\/thor\\.weidian\\.com\\/appconf\\/getAppConfig\\//i then script(\"https://hub.kelee.one/js/Weidian/getAppConfig.js\") with tag=\"配置修改\", requires_body=true, binary_body_mode=true",
+      "line 55: Unconverted script line: response if ${url} ~= /^https:\\/\\/thor\\.weidian\\.com\\/wgs\\/wallet\\.query\\.order\\.entrance\\//i then script(\"https://hub.kelee.one/js/Weidian/wallet.js\") with tag=\"精简钱包区\", requires_body=true, binary_body_mode=true"
     ]
   },
   {
     "name": "威锋去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/WPForum_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/WPForum_remove_ads.lpx",
     "output": "surge-modules/WPForum_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "微脉圈去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Weimai_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Weimai_remove_ads.lpx",
     "output": "surge-modules/Weimai_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "微信公众号去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Weixin_Official_Accounts_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Weixin_Official_Accounts_remove_ads.lpx",
     "output": "surge-modules/Weixin_Official_Accounts_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "微信外部链接解锁",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Weixin_external_links_unlock.lpx",
+    "source": "https://hub.kelee.one/plugins/Weixin_external_links_unlock.lpx",
     "output": "surge-modules/Weixin_external_links_unlock.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 14: Unconverted script line: response if ${url} ~= /^https\\:\\/\\/(weixin110\\.qq|security.wechat)\\.com\\/cgi-bin\\/mmspamsupport-bin\\/newredirectconfirmcgi\\?/i then script(\"https://kelee.one/Resource/JavaScript/Weixin/Weixin_external_links_unlock.js\") with tag=\"微信外部链接解锁\", requires_body=true"
+      "line 14: Unconverted script line: response if ${url} ~= /^https\\:\\/\\/(weixin110\\.qq|security.wechat)\\.com\\/cgi-bin\\/mmspamsupport-bin\\/newredirectconfirmcgi\\?/i then script(\"https://hub.kelee.one/js/Weixin/Weixin_external_links_unlock.js\") with tag=\"微信外部链接解锁\", requires_body=true"
     ]
   },
   {
     "name": "微信小程序去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/WexinMiniPrograms_Remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/WexinMiniPrograms_Remove_ads.lpx",
     "output": "surge-modules/WexinMiniPrograms_Remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 213: Unconverted script line: response if ${url} ~= /^https:\\/\\/webapi\\.qmai\\.cn\\/web\\/catering\\/design\\/homePage-Config/i then script(\"https://kelee.one/Resource/JavaScript/WexinMiniPrograms/kff/kff.js\") with tag=\"企迈点单系统去广告\", requires_body=true",
-      "line 215: Unconverted script line: response if ${url} ~= /^https:\\/\\/ump\\.ems\\.com\\.cn\\/new-generation-extend\\/redis\\/pageInfoByChannel/i then script(\"https://kelee.one/Resource/JavaScript/WexinMiniPrograms/ems/ems.js\") with tag=\"EMS中国邮政物流速递去广告\", requires_body=true",
-      "line 217: Unconverted script line: response if ${url} ~= /^https:\\/\\/mapi\\.xiaotucc\\.com\\/(mall\\/main|main_page\\/index\\/getActivity)/i then script(\"https://kelee.one/Resource/JavaScript/WexinMiniPrograms/xiaotucc/xiaotucc.js\") with tag=\"小兔充充去广告\", requires_body=true",
-      "line 219: Unconverted script line: response if ${url} ~= /^https:\\/\\/minifm\\.maxxipoint\\.com\\/banner\\/list/i then script(\"https://kelee.one/Resource/JavaScript/WexinMiniPrograms/FamilyMart/FamilyMart.js\") with tag=\"全家微会员去广告\", requires_body=true",
-      "line 221: Unconverted script line: response if ${url} ~= /^https:\\/\\/lawsonapi\\.yorentown\\.com\\/area\\/sh-lawson\\/app\\/v1\\/home/i then script(\"https://kelee.one/Resource/JavaScript/WexinMiniPrograms/lawson/lawson.js\") with tag=\"罗森点点去广告\", requires_body=true",
-      "line 223: Unconverted script line: response if ${url} ~= /^https:\\/\\/miniapp\\.sexytea2013\\.com\\/cms\\/slot\\/queryByCodes\\?codes=INDEX_TOP_BANNER/i then script(\"https://kelee.one/Resource/JavaScript/WexinMiniPrograms/chayanyuese/chayanyuese_remove_ads.js\") with tag=\"茶颜悦色去广告\", requires_body=true",
-      "line 225: Unconverted script line: response if ${url} ~= /^https:\\/\\/coco-com\\.e\\.verystar\\.net\\/v1\\/home\\/info/i then script(\"https://kelee.one/Resource/JavaScript/WexinMiniPrograms/coco/coco.js\") with tag=\"COCO点单去广告\", requires_body=true",
-      "line 227: Unconverted script line: response if ${url} ~= /^https:\\/\\/htwkop\\.xiaojukeji\\.com\\/gateway\\?api=hm\\.fa\\.homeConfig/i then script(\"https://kelee.one/Resource/JavaScript/WexinMiniPrograms/qingju/qingju.js\") with tag=\"滴滴青桔去广告\", requires_body=true",
-      "line 229: Unconverted script line: response if ${url} ~= /^https:\\/\\/cappapi\\.alittle-tea\\.com\\/open\\?method=catering\\.set\\.ad/i then script(\"https://kelee.one/Resource/JavaScript/WexinMiniPrograms/alittle-tea/alittle-tea.js\") with tag=\"一点点+去广告\", requires_body=true",
-      "line 231: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.prod\\.dj\\.mstand\\.cn\\/scrm\\/mini\\/app\\/index\\/info/i then script(\"https://kelee.one/Resource/JavaScript/WexinMiniPrograms/M_Stand/M_Stand.js\") with tag=\"M Stand去广告\", requires_body=true",
-      "line 233: Unconverted script line: response if ${url} ~= /^https:\\/\\/passenger\\.t3go\\.cn\\/(solution\\-|common\\-)?(passenger\\-)?(activity\\-|app\\-)?api\\/notoken\\/(trip\\/)?api\\/(home\\/|common\\/)?(v[1-3]\\/)?(ad\\/getNegativescreen|solution\\/passenger\\/open\\/getHomeMenu|leftmenu|getHomeInfoGlobal)/i then script(\"https://kelee.one/Resource/JavaScript/WexinMiniPrograms/T3/T3.js\") with tag=\"T3出行去广告\", requires_body=true",
-      "line 235: Unconverted script line: response if ${url} ~= /^https:\\/\\/newton\\.gumingnc\\.com\\/newton-buyer\\/newton\\/buyer\\/(ump|touch|external\\/front)/i then script(\"https://kelee.one/Resource/JavaScript/WexinMiniPrograms/ming/ming.js\") with tag=\"古茗去广告\", requires_body=true"
+      "line 318: Unconverted script line: response if ${url} ~= /^https:\\/\\/webapi\\.qmai\\.cn\\/web\\/catering\\/design\\/homePage-Config/i then script(\"https://hub.kelee.one/js/WexinMiniPrograms/kff/kff.js\") with tag=\"企迈点单系统去广告\", requires_body=true",
+      "line 321: Unconverted script line: response if ${url} ~= /^https:\\/\\/ump\\.ems\\.com\\.cn\\/new-generation-extend\\/redis\\/pageInfoByChannel/i then script(\"https://hub.kelee.one/js/WexinMiniPrograms/ems/ems.js\") with tag=\"EMS中国邮政物流速递去广告\", requires_body=true",
+      "line 324: Unconverted script line: response if ${url} ~= /^https:\\/\\/mapi\\.xiaotucc\\.com\\/(mall\\/main|main_page\\/index\\/getActivity)/i then script(\"https://hub.kelee.one/js/WexinMiniPrograms/xiaotucc/xiaotucc.js\") with tag=\"小兔充充去广告\", requires_body=true",
+      "line 327: Unconverted script line: response if ${url} ~= /^https:\\/\\/minifm\\.maxxipoint\\.com\\/banner\\/list/i then script(\"https://hub.kelee.one/js/WexinMiniPrograms/FamilyMart/FamilyMart.js\") with tag=\"全家微会员去广告\", requires_body=true",
+      "line 330: Unconverted script line: response if ${url} ~= /^https:\\/\\/lawsonapi\\.yorentown\\.com\\/area\\/sh-lawson\\/app\\/v1\\/home/i then script(\"https://hub.kelee.one/js/WexinMiniPrograms/lawson/lawson.js\") with tag=\"罗森点点去广告\", requires_body=true",
+      "line 333: Unconverted script line: response if ${url} ~= /^https:\\/\\/miniapp\\.sexytea2013\\.com\\/cms\\/slot\\/queryByCodes\\?codes=INDEX_TOP_BANNER/i then script(\"https://hub.kelee.one/js/WexinMiniPrograms/chayanyuese/chayanyuese_remove_ads.js\") with tag=\"茶颜悦色去广告\", requires_body=true",
+      "line 336: Unconverted script line: response if ${url} ~= /^https:\\/\\/coco-com\\.e\\.verystar\\.net\\/v1\\/home\\/info/i then script(\"https://hub.kelee.one/js/WexinMiniPrograms/coco/coco.js\") with tag=\"COCO点单去广告\", requires_body=true",
+      "line 339: Unconverted script line: response if ${url} ~= /^https:\\/\\/htwkop\\.xiaojukeji\\.com\\/gateway\\?api=hm\\.fa\\.homeConfig/i then script(\"https://hub.kelee.one/js/WexinMiniPrograms/qingju/qingju.js\") with tag=\"滴滴青桔去广告\", requires_body=true",
+      "line 342: Unconverted script line: response if ${url} ~= /^https:\\/\\/cappapi\\.alittle-tea\\.com\\/open\\?method=catering\\.set\\.ad/i then script(\"https://hub.kelee.one/js/WexinMiniPrograms/alittle-tea/alittle-tea.js\") with tag=\"一点点+去广告\", requires_body=true",
+      "line 345: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.prod\\.dj\\.mstand\\.cn\\/scrm\\/mini\\/app\\/index\\/info/i then script(\"https://hub.kelee.one/js/WexinMiniPrograms/M_Stand/M_Stand.js\") with tag=\"M Stand去广告\", requires_body=true",
+      "line 348: Unconverted script line: response if ${url} ~= /^https:\\/\\/passenger\\.t3go\\.cn\\/(solution\\-|common\\-)?(passenger\\-)?(activity\\-|app\\-)?api\\/notoken\\/(trip\\/)?api\\/(home\\/|common\\/)?(v[1-3]\\/)?(ad\\/getNegativescreen|solution\\/passenger\\/open\\/getHomeMenu|leftmenu|getHomeInfoGlobal)/i then script(\"https://hub.kelee.one/js/WexinMiniPrograms/T3/T3.js\") with tag=\"T3出行去广告\", requires_body=true",
+      "line 351: Unconverted script line: response if ${url} ~= /^https:\\/\\/newton\\.gumingnc\\.com\\/newton-buyer\\/newton\\/buyer\\/(ump|touch|external\\/front)/i then script(\"https://hub.kelee.one/js/WexinMiniPrograms/ming/ming.js\") with tag=\"古茗去广告\", requires_body=true"
     ]
   },
   {
     "name": "沃尔玛去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Walmart_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Walmart_remove_ads.lpx",
     "output": "surge-modules/Walmart_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "蜗牛睡眠去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/SnailSleep_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/SnailSleep_remove_ads.lpx",
     "output": "surge-modules/SnailSleep_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "无他相机去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/WutaCamera_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/WutaCamera_remove_ads.lpx",
     "output": "surge-modules/WutaCamera_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "下厨房去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/XiaChuFang_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/XiaChuFang_remove_ads.lpx",
     "output": "surge-modules/XiaChuFang_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "香港抖音去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/HKDouYin_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/HKDouYin_remove_ads.lpx",
     "output": "surge-modules/HKDouYin_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "向日葵去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/OraySunlogin_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/OraySunlogin_remove_ads.lpx",
     "output": "surge-modules/OraySunlogin_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "闲鱼去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/FleaMarket_remove_ads.lpx",
     "output": "surge-modules/FleaMarket_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "小白智慧打印去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/XiaobaiPrint_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/XiaobaiPrint_remove_ads.lpx",
     "output": "surge-modules/XiaobaiPrint_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "小蚕霸王餐去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/XiaoCan_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/XiaoCan_remove_ads.lpx",
     "output": "surge-modules/XiaoCan_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "小店掌柜去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/ShopKeeperAdmin_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/ShopKeeperAdmin_remove_ads.lpx",
     "output": "surge-modules/ShopKeeperAdmin_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "小黑盒去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/XiaoHeiHe_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/XiaoHeiHe_remove_ads.lpx",
     "output": "surge-modules/XiaoHeiHe_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "小红书去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/RedPaper_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/RedPaper_remove_ads.lpx",
     "output": "surge-modules/RedPaper_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 31: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/v1\\/note\\/(?:imagefeed|live_photo\\/save)/i then script(\"https://kelee.one/Resource/JavaScript/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除图片和实况照片水印\", requires_body=true",
-      "line 33: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/v1\\/system\\/service\\/ui\\/config\\?/i then script(\"https://kelee.one/Resource/JavaScript/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除整体配置 ui\", requires_body=true",
-      "line 35: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/v1\\/system_service\\/config\\?/i then script(\"https://kelee.one/Resource/JavaScript/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除开屏广告 config\", requires_body=true",
-      "line 37: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/v2\\/system_service\\/splash_config/i then script(\"https://kelee.one/Resource/JavaScript/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除开屏广告 splash_config\", requires_body=true",
-      "line 39: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/v2\\/(?:note\\/widgets|user\\/followings\\/followfeed)/i then script(\"https://kelee.one/Resource/JavaScript/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除详情页小部件、关注页感兴趣的人\", requires_body=true",
-      "line 41: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/v4\\/followfeed\\?/i then script(\"https://kelee.one/Resource/JavaScript/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除信息流广告\", requires_body=true",
-      "line 43: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/v5\\/recommend\\/user\\/follow_recommend\\?/i then script(\"https://kelee.one/Resource/JavaScript/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除详情页感兴趣的人\", requires_body=true",
-      "line 45: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/(?:v1\\/interaction\\/comment\\/video\\/download|v5\\/note\\/comment\\/list)/i then script(\"https://kelee.one/Resource/JavaScript/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除评论区实况照片水印\", requires_body=true",
-      "line 47: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/(?:v2\\/note\\/feed|v3\\/note\\/videofeed)/i then script(\"https://kelee.one/Resource/JavaScript/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除图片和视频水印\", requires_body=true",
-      "line 49: Unconverted script line: response if ${url} ~= /^https:\\/\\/(?:edith|rec)\\.xiaohongshu\\.com\\/api\\/sns\\/v6\\/homefeed\\?/i then script(\"https://kelee.one/Resource/JavaScript/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除信息流广告\", requires_body=true",
-      "line 51: Unconverted script line: response if ${url} ~= /^https:\\/\\/(?:edith|so)\\.xiaohongshu\\.com\\/api\\/sns\\/v10\\/search\\/notes\\?/i then script(\"https://kelee.one/Resource/JavaScript/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除搜索页广告\", requires_body=true",
-      "line 53: Unconverted script line: response if ${url} ~= /^https:\\/\\/(?:edith|rec|www)\\.xiaohongshu\\.com\\/api\\/sns\\/(?:v4\\/note\\/videofeed|v10\\/note\\/video\\/save)/i then script(\"https://kelee.one/Resource/JavaScript/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除视频水印\", requires_body=true"
+      "line 35: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/v1\\/note\\/(?:imagefeed|live_photo\\/save)/i then script(\"https://hub.kelee.one/js/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除图片和实况照片水印\", requires_body=true",
+      "line 37: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/v1\\/system\\/service\\/ui\\/config\\?/i then script(\"https://hub.kelee.one/js/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除整体配置 ui\", requires_body=true",
+      "line 39: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/v1\\/system_service\\/config\\?/i then script(\"https://hub.kelee.one/js/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除开屏广告 config\", requires_body=true",
+      "line 41: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/v2\\/system_service\\/splash_config/i then script(\"https://hub.kelee.one/js/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除开屏广告 splash_config\", requires_body=true",
+      "line 43: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/v2\\/(?:note\\/widgets|user\\/followings\\/followfeed)/i then script(\"https://hub.kelee.one/js/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除详情页小部件、关注页感兴趣的人\", requires_body=true",
+      "line 45: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/v4\\/followfeed\\?/i then script(\"https://hub.kelee.one/js/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除信息流广告\", requires_body=true",
+      "line 47: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/v5\\/recommend\\/user\\/follow_recommend\\?/i then script(\"https://hub.kelee.one/js/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除详情页感兴趣的人\", requires_body=true",
+      "line 49: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/(?:v1\\/interaction\\/comment\\/video\\/download|v5\\/note\\/comment\\/list)/i then script(\"https://hub.kelee.one/js/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除评论区实况照片水印\", requires_body=true",
+      "line 51: Unconverted script line: response if ${url} ~= /^https:\\/\\/edith\\.xiaohongshu\\.com\\/api\\/sns\\/(?:v2\\/note\\/feed|v3\\/note\\/videofeed)/i then script(\"https://hub.kelee.one/js/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除图片和视频水印\", requires_body=true",
+      "line 53: Unconverted script line: response if ${url} ~= /^https:\\/\\/(?:edith|rec)\\.xiaohongshu\\.com\\/api\\/sns\\/v6\\/homefeed\\?/i then script(\"https://hub.kelee.one/js/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除信息流广告\", requires_body=true",
+      "line 55: Unconverted script line: response if ${url} ~= /^https:\\/\\/(?:edith|so)\\.xiaohongshu\\.com\\/api\\/sns\\/v10\\/search\\/notes\\?/i then script(\"https://hub.kelee.one/js/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除搜索页广告\", requires_body=true",
+      "line 57: Unconverted script line: response if ${url} ~= /^https:\\/\\/(?:edith|rec|www)\\.xiaohongshu\\.com\\/api\\/sns\\/(?:v4\\/note\\/videofeed|v10\\/note\\/video\\/save)/i then script(\"https://hub.kelee.one/js/RedPaper/RedPaper_remove_ads.js\") with tag=\"移除视频水印\", requires_body=true"
     ]
   },
   {
     "name": "小桔充电去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/XiaojukejiCharge_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/XiaojukejiCharge_remove_ads.lpx",
     "output": "surge-modules/XiaojukejiCharge_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "小喵看书去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/MiaoRead_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/MiaoRead_remove_ads.lpx",
     "output": "surge-modules/MiaoRead_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "小米音箱去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/XiaomiSpeaker_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/XiaomiSpeaker_remove_ads.lpx",
     "output": "surge-modules/XiaomiSpeaker_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "小睡眠去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/HeartideBrainWave_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/HeartideBrainWave_remove_ads.lpx",
     "output": "surge-modules/HeartideBrainWave_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "小象超市去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/iMaiCai_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/iMaiCai_remove_ads.lpx",
     "output": "surge-modules/iMaiCai_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 23: Unconverted script line: response if ${url} ~= /^https:\\/\\/portal-portm\\.meituan\\.com\\/horn_ios\\/mergeRequest/i then script(\"https://kelee.one/Resource/JavaScript/iMaiCai/iMaiCai_remove_ads.js\") with tag=\"移除下发广告\", requires_body=true"
+      "line 31: Unconverted script line: response if ${url} ~= /^https:\\/\\/portal-portm\\.meituan\\.com\\/horn_ios\\/mergeRequest/i then script(\"https://hub.kelee.one/js/iMaiCai/iMaiCai_remove_ads.js\") with tag=\"移除下发广告\", requires_body=true"
     ]
   },
   {
     "name": "小宇宙去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/CosmosPodcast_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/CosmosPodcast_remove_ads.lpx",
     "output": "surge-modules/CosmosPodcast_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "喜马拉雅去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Himalaya_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Himalaya_remove_ads.lpx",
     "output": "surge-modules/Himalaya_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "行者户外去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/OnTheWay_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/OnTheWay_remove_ads.lpx",
     "output": "surge-modules/OnTheWay_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "新浪财经去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/SinaStock_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/SinaStock_remove_ads.lpx",
     "output": "surge-modules/SinaStock_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "雪球去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Snowball_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Snowball_remove_ads.lpx",
     "output": "surge-modules/Snowball_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "学习通去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/ChaoXingStudy_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/ChaoXingStudy_remove_ads.lpx",
     "output": "surge-modules/ChaoXingStudy_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "迅雷去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/XunLei_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/XunLei_remove_ads.lpx",
     "output": "surge-modules/XunLei_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "医考帮去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/YiKaoBang_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/YiKaoBang_remove_ads.lpx",
     "output": "surge-modules/YiKaoBang_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "一刻相册去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/BaiduPhoto_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/BaiduPhoto_remove_ads.lpx",
     "output": "surge-modules/BaiduPhoto_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "萤石云视频去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/VideoGo_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/VideoGo_remove_ads.lpx",
     "output": "surge-modules/VideoGo_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "一甜相机去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Yitian_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Yitian_remove_ads.lpx",
     "output": "surge-modules/Yitian_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "易校园去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/YiSchool_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/YiSchool_remove_ads.lpx",
     "output": "surge-modules/YiSchool_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "有道翻译官去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/YoudaoTrans_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/YoudaoTrans_remove_ads.lpx",
     "output": "surge-modules/YoudaoTrans_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "有道云笔记去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/YoudaoNote_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/YoudaoNote_remove_ads.lpx",
     "output": "surge-modules/YoudaoNote_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "优酷视频去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/YouKu_Video_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/YouKu_Video_remove_ads.lpx",
     "output": "surge-modules/YouKu_Video_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "阅友去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Yueyou_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Yueyou_remove_ads.lpx",
     "output": "surge-modules/Yueyou_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "云鲸智能去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/NarwelRobots_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/NarwelRobots_remove_ads.lpx",
     "output": "surge-modules/NarwelRobots_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "掌上无畏契约去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/ValorantBible_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/ValorantBible_remove_ads.lpx",
     "output": "surge-modules/ValorantBible_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "掌上英雄联盟去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/LOL_Bible_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/LOL_Bible_remove_ads.lpx",
     "output": "surge-modules/LOL_Bible_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "掌阅去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/iReader_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/iReader_remove_ads.lpx",
     "output": "surge-modules/iReader_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "直播吧去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Zhibo8_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Zhibo8_remove_ads.lpx",
     "output": "surge-modules/Zhibo8_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "智慧苏州去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/SuZhouCitizenCard_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/SuZhouCitizenCard_remove_ads.lpx",
     "output": "surge-modules/SuZhouCitizenCard_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "知乎去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Zhihu_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/Zhihu_remove_ads.lpx",
     "output": "surge-modules/Zhihu_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "智联招聘去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/ZhiLianZhaoPin_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/ZhiLianZhaoPin_remove_ads.lpx",
     "output": "surge-modules/ZhiLianZhaoPin_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "知识星球去水印",
-    "source": "https://kelee.one/Tool/Loon/Lpx/UnnooQuan_remove_watermark.lpx",
+    "source": "https://hub.kelee.one/plugins/UnnooQuan_remove_watermark.lpx",
     "output": "surge-modules/UnnooQuan_remove_watermark.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "中国人保去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/PICC_Insurance_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/PICC_Insurance_remove_ads.lpx",
     "output": "surge-modules/PICC_Insurance_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 19: Unconverted script line: response if ${url} ~= /^https:\\/\\/zgrb\\.epicc\\.com\\.cn\\/G-HAPP\\/a\\/config\\/homeInit\\/v3/i then script(\"https://kelee.one/Resource/JavaScript/PICC_Insurance/PICC_Insurance_remove_ads.js\") with tag=\"移除主页推广\", requires_body=true",
-      "line 21: Unconverted script line: response if ${url} ~= /^https:\\/\\/zgrb\\.epicc\\.com\\.cn\\/G-HAPP\\/mpageconfig\\/myPageConfigList\\/v3/i then script(\"https://kelee.one/Resource/JavaScript/PICC_Insurance/PICC_Insurance_remove_ads.js\") with tag=\"移除我的页面推广\", requires_body=true"
+      "line 23: Unconverted script line: response if ${url} ~= /^https:\\/\\/zgrb\\.epicc\\.com\\.cn\\/G-HAPP\\/a\\/config\\/homeInit\\/v3/i then script(\"https://hub.kelee.one/js/PICC_Insurance/PICC_Insurance_remove_ads.js\") with tag=\"移除主页推广\", requires_body=true",
+      "line 26: Unconverted script line: response if ${url} ~= /^https:\\/\\/zgrb\\.epicc\\.com\\.cn\\/G-HAPP\\/mpageconfig\\/myPageConfigList\\/v3/i then script(\"https://hub.kelee.one/js/PICC_Insurance/PICC_Insurance_remove_ads.js\") with tag=\"移除我的页面推广\", requires_body=true"
     ]
   },
   {
     "name": "中国天气去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/WeatherChina_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/WeatherChina_remove_ads.lpx",
     "output": "surge-modules/WeatherChina_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "中国移动云盘去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/mobileClouds_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/mobileClouds_remove_ads.lpx",
     "output": "surge-modules/mobileClouds_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 14: Unconverted script line: response if ${url} ~= /^https:\\/\\/jzts\\.cmpassport\\.com\\/personalized\\/getPushContent/i then script(\"https://kelee.one/Resource/JavaScript/mobileClouds/mobileClouds_remove_ads.js\") with tag=\"移除开屏广告\", requires_body=true",
-      "line 16: Unconverted script line: response if ${url} ~= /^https:\\/\\/ad\\.mcloud\\.139\\.com\\/advertapi\\/adv-filter\\//i then script(\"https://kelee.one/Resource/JavaScript/mobileClouds/mobileClouds_remove_ads.js\") with tag=\"移除应用内广告\", requires_body=true"
+      "line 14: Unconverted script line: response if ${url} ~= /^https:\\/\\/jzts\\.cmpassport\\.com\\/personalized\\/getPushContent/i then script(\"https://hub.kelee.one/js/mobileClouds/mobileClouds_remove_ads.js\") with tag=\"移除开屏广告\", requires_body=true",
+      "line 16: Unconverted script line: response if ${url} ~= /^https:\\/\\/ad\\.mcloud\\.139\\.com\\/advertapi\\/adv-filter\\//i then script(\"https://hub.kelee.one/js/mobileClouds/mobileClouds_remove_ads.js\") with tag=\"移除应用内广告\", requires_body=true"
     ]
   },
   {
     "name": "中华万年历去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/EtouchEcalendar_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/EtouchEcalendar_remove_ads.lpx",
     "output": "surge-modules/EtouchEcalendar_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "转转去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/ZhuanZhuan_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/ZhuanZhuan_remove_ads.lpx",
     "output": "surge-modules/ZhuanZhuan_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "自动加入TestFlight",
-    "source": "https://kelee.one/Tool/Loon/Lpx/Auto_Join_TF.lpx",
+    "source": "https://hub.kelee.one/plugins/Auto_Join_TF.lpx",
     "output": "surge-modules/Auto_Join_TF.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 25: Unconverted script line: request if ${url} ~= /^https?:\\/\\/testflight\\.apple\\.com\\/v3\\/accounts\\/.*\\/apps$/i then script(\"https://kelee.one/Resource/JavaScript/TestFlight/CaptureAccountToken.js\") with enable=${CaptureAccountToken}, tag=\"获取账号令牌\"",
-      "line 26: Script line does not contain script-path: cron ${TaskCron} then script(\"https://kelee.one/Resource/JavaScript/TestFlight/AutoJoinTF.js\") with enable=${RunTask}, tag=\"自动加入TF\", timeout=600",
-      "line 27: Script line does not contain script-path: cron ${TaskMonitor} then script(\"https://kelee.one/Resource/JavaScript/TestFlight/AutoMonitorTF.js\") with enable=${RunMonitor}, tag=\"监控TF位置\", timeout=30"
+      "line 25: Unconverted script line: request if ${url} ~= /^https?:\\/\\/testflight\\.apple\\.com\\/v3\\/accounts\\/.*\\/apps$/i then script(\"https://hub.kelee.one/js/TestFlight/CaptureAccountToken.js\") with enable=${CaptureAccountToken}, tag=\"获取账号令牌\"",
+      "line 26: Script line does not contain script-path: cron ${TaskCron} then script(\"https://hub.kelee.one/js/TestFlight/AutoJoinTF.js\") with enable=${RunTask}, tag=\"自动加入TF\", timeout=600",
+      "line 27: Script line does not contain script-path: cron ${TaskMonitor} then script(\"https://hub.kelee.one/js/TestFlight/AutoMonitorTF.js\") with enable=${RunMonitor}, tag=\"监控TF位置\", timeout=30"
     ]
   },
   {
     "name": "纵横小说去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/ZongHeng_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/ZongHeng_remove_ads.lpx",
     "output": "surge-modules/ZongHeng_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []
   },
   {
     "name": "最美壁纸去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/iWallBiZhi_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/iWallBiZhi_remove_ads.lpx",
     "output": "surge-modules/iWallBiZhi_remove_ads.sgmodule",
     "status": "needs-review",
     "warnings": [
-      "line 19: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.fzxhmy\\.com\\/core\\/initialize\\?/i then script(\"https://kelee.one/Resource/JavaScript/iWallBiZhi/core_initialize.js\") with tag=\"移除首页广告配置\", requires_body=true",
-      "line 21: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.fzxhmy\\.com\\/landing\\/initialize\\?/i then script(\"https://kelee.one/Resource/JavaScript/iWallBiZhi/landing_initialize.js\") with tag=\"移除首页轮播图广告\", requires_body=true",
-      "line 23: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.fzxhmy\\.com\\/avatar\\/landing\\?/i then script(\"https://kelee.one/Resource/JavaScript/iWallBiZhi/landing.js\") with tag=\"移除头像页横幅跳转\", requires_body=true"
+      "line 22: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.fzxhmy\\.com\\/core\\/initialize\\?/i then script(\"https://hub.kelee.one/js/iWallBiZhi/core_initialize.js\") with tag=\"移除首页广告配置\", requires_body=true",
+      "line 25: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.fzxhmy\\.com\\/landing\\/initialize\\?/i then script(\"https://hub.kelee.one/js/iWallBiZhi/landing_initialize.js\") with tag=\"移除首页轮播图广告\", requires_body=true",
+      "line 28: Unconverted script line: response if ${url} ~= /^https:\\/\\/api\\.fzxhmy\\.com\\/avatar\\/landing\\?/i then script(\"https://hub.kelee.one/js/iWallBiZhi/landing.js\") with tag=\"移除头像页横幅跳转\", requires_body=true"
     ]
   },
   {
     "name": "最右去广告",
-    "source": "https://kelee.one/Tool/Loon/Lpx/ZuiYou_remove_ads.lpx",
+    "source": "https://hub.kelee.one/plugins/ZuiYou_remove_ads.lpx",
     "output": "surge-modules/ZuiYou_remove_ads.sgmodule",
     "status": "ok",
     "warnings": []

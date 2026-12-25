@@ -1,8 +1,8 @@
 #!name=代理链路检测 - Surge
 #!desc=查看目标节点的代理走向，在插件列表中点击此插件上的链接查看使用方法。；由 Loon 插件自动转换为 Surge 模块，建议导入前抽查。
-#!homepage=https://kelee.one/Tool/Loon/Lpx/NodeLinkCheck.lpx
+#!homepage=https://hub.kelee.one/plugins/NodeLinkCheck.lpx
 #!system=ios
-#!openUrl=https://github.com/luestr/ProxyResource/blob/main/Resource/Markdown/NodeLinkCheck/README.md
+#!openUrl=http://10.0.0.5:3100/isous/ProxyResource/src/branch/main/Resource/Markdown/NodeLinkCheck/README.md
 #!author=I-am-R-E[https://github.com/I-am-R-E]
 #!tag=节点检测
 #!system=
@@ -12,4 +12,4 @@
 #!date=2026-10-02 13:57:49
 
 [Script]
-generic then script("https://kelee.one/Resource/JavaScript/NodeLinkCheck/NodeLinkCheck.js") with tag="代理链路检测", img_url="link.circle.system"
+generic then script("https://hub.kelee.one/js/NodeLinkCheck/NodeLinkCheck.js") with tag="代理链路检测", img_url="link.circle.system"
